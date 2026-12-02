@@ -1,0 +1,12 @@
+[Wed Dec  2 11:18:25 SEAST 2026] === TRAIN v1_yolo11n_e100_b12
+[Wed Dec  2 12:45:07 SEAST 2026] v1_yolo11n_e100_b12 lỗi ở lần 1, resume...
+      0 [main] bash 1309 dofork: child -1 - forked process 30164 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+scripts/run_two_models.sh: fork: retry: Resource temporarily unavailable
+1029533 [main] bash 1309 dofork: child -1 - forked process 20264 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+scripts/run_two_models.sh: fork: retry: Resource temporarily unavailable
+3043850 [main] bash 1309 dofork: child -1 - forked process 26656 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+scripts/run_two_models.sh: fork: retry: Resource temporarily unavailable
+[Wed Dec  2 18:36:30 SEAST 2026] === KHỞI ĐỘNG LẠI (workers=0), resume từ epoch 71
+[Wed Dec  2 18:36:31 SEAST 2026] === TRAIN v1_yolo11n_e100_b12
+[Wed Dec  2 18:47:52 SEAST 2026] workers=0 quá chậm (~210 s/epoch) -> dừng ở epoch 74, resume với workers=2
+[12/02/2026 18:58:33] === Chạy độc lập với VS Code: bash scripts/run_all.sh (resume YOLO11n từ epoch 81, workers=2); bỏ YOLO11s theo yêu cầu

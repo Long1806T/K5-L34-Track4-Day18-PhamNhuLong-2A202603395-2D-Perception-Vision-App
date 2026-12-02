@@ -1,0 +1,794 @@
+key,error_type,detail,severity
+train/0-280649-3-162-1-105356026116_jpg.rf.3b8890825c80fb6202f7363a8fb6f915.jpg,helmet_box_too_large,Helmet covers 17% image,review
+train/0-280649-3-162-1-105356026116_jpg.rf.3b8890825c80fb6202f7363a8fb6f915.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/0-280649-3-203-1-98084522788_jpg.rf.a24ed1eb5719421fab18deb4b8191cb7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/0-280774-3-107-1-92406457259_jpg.rf.c9083e2ae6b4af002f0b08f24706456e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/0-280774-3-120-1-100660120472_jpg.rf.e7605f33c6f414a7b7d6a199515b22ac.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/002_cross-helmet-x1_jpg.rf.34caa65c37a4dfd5a51e5f164dda0fb3.jpg,helmet_box_too_large,Helmet covers 38% image,review
+train/002_cross-helmet-x1_jpg.rf.34caa65c37a4dfd5a51e5f164dda0fb3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/100_07d3920a_cc07_4272_94e5_60194f001537_jpeg_jpg.rf.d7c59983d0bce22d488dc3e678a0c071.jpg,helmet_box_too_large,Helmet covers 27% image,review
+train/100_07d3920a_cc07_4272_94e5_60194f001537_jpeg_jpg.rf.d7c59983d0bce22d488dc3e678a0c071.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/102_8263a6df_4cd7_44ef_88b0_366f7038bdbd_jpeg_jpg.rf.86875e0c9601edc5ca8a8e7e27bc17d8.jpg,helmet_box_too_large,Helmet covers 33% image,review
+train/102_8263a6df_4cd7_44ef_88b0_366f7038bdbd_jpeg_jpg.rf.86875e0c9601edc5ca8a8e7e27bc17d8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/10_1ce9c985_d9f9_4f78_ad07_e33dc09e3687_jpeg_jpg.rf.1c360c6c31ac6edf15506b1be01732ff.jpg,helmet_box_too_large,Helmet covers 37% image,review
+train/10_1ce9c985_d9f9_4f78_ad07_e33dc09e3687_jpeg_jpg.rf.1c360c6c31ac6edf15506b1be01732ff.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/10_1ce9c985_d9f9_4f78_ad07_e33dc09e3687_jpeg_jpg.rf.39ef5ba7686a1551fe3c686befc6a27d.jpg,helmet_box_too_large,Helmet covers 41% image,review
+train/10_1ce9c985_d9f9_4f78_ad07_e33dc09e3687_jpeg_jpg.rf.39ef5ba7686a1551fe3c686befc6a27d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/114_62e3f87b_887d_4e2a_8e52_b72735b5de27_jpeg_jpg.rf.1bc2dfa5f8121c323574d6f9dadcd92d.jpg,helmet_box_too_large,Helmet covers 69% image,review
+train/114_62e3f87b_887d_4e2a_8e52_b72735b5de27_jpeg_jpg.rf.1bc2dfa5f8121c323574d6f9dadcd92d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/120_baf79796_74ad_4391_a852_3c78d99b519a_jpeg_jpg.rf.c7fb5425ad9482da5df680f4873893a6.jpg,helmet_box_too_large,Helmet covers 43% image,review
+train/120_baf79796_74ad_4391_a852_3c78d99b519a_jpeg_jpg.rf.c7fb5425ad9482da5df680f4873893a6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/124_074a5436_81bd_4f9d_88d7_1b48e8c41b48_jpeg_jpg.rf.a363cedbabe4fe9756fa6d3918575cd1.jpg,helmet_box_too_large,Helmet covers 66% image,review
+train/124_074a5436_81bd_4f9d_88d7_1b48e8c41b48_jpeg_jpg.rf.a363cedbabe4fe9756fa6d3918575cd1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/130_a1cb3ab1_df64_4f1d_bb26_0ea6e8995c4c_jpeg_jpg.rf.c1217b61351d61961dbf47e9722b2ae6.jpg,helmet_box_too_large,Helmet covers 29% image,review
+train/130_a1cb3ab1_df64_4f1d_bb26_0ea6e8995c4c_jpeg_jpg.rf.c1217b61351d61961dbf47e9722b2ae6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/134_6ad66134_c2ff_4adb_9e0c_98399df463b2_jpeg_jpg.rf.93b303fdc9b66135b19ae60ec011c8f7.jpg,helmet_box_too_large,Helmet covers 42% image,review
+train/134_6ad66134_c2ff_4adb_9e0c_98399df463b2_jpeg_jpg.rf.93b303fdc9b66135b19ae60ec011c8f7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/136634_jpg.rf.f0098198f97df94fa23443cd60ad8618.jpg,helmet_box_too_large,Helmet covers 19% image,review
+train/136634_jpg.rf.f0098198f97df94fa23443cd60ad8618.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/136_e21dbbf7_81fc_4d76_96f3_8d350c56f1da_jpeg_jpg.rf.4d43107c5619c686d204cba01dfad3b0.jpg,helmet_box_too_large,Helmet covers 28% image,review
+train/136_e21dbbf7_81fc_4d76_96f3_8d350c56f1da_jpeg_jpg.rf.4d43107c5619c686d204cba01dfad3b0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/13_e8518245_7e91_4f26_a211_646a8da7b384_jpeg_jpg.rf.27085a1f629c74c8325951b23b30cbba.jpg,helmet_box_too_large,Helmet covers 48% image,review
+train/13_e8518245_7e91_4f26_a211_646a8da7b384_jpeg_jpg.rf.27085a1f629c74c8325951b23b30cbba.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/14_4f820401_86e8_4bd3_8630_0ab7ee8379a9_jpeg_jpg.rf.8f8a193e1ef890f8e629ed092c7392a9.jpg,helmet_box_too_large,Helmet covers 46% image,review
+train/14_4f820401_86e8_4bd3_8630_0ab7ee8379a9_jpeg_jpg.rf.8f8a193e1ef890f8e629ed092c7392a9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/1638029132127_jpg.rf.569c4816ad686fbeec303d1aab424374.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/197_8dc18d57_49e0_4ba2_bd47_0ee86f3a920f_jpeg_jpg.rf.591748e71962a5587b8b8f168015aad3.jpg,helmet_box_too_large,Helmet covers 37% image,review
+train/197_8dc18d57_49e0_4ba2_bd47_0ee86f3a920f_jpeg_jpg.rf.591748e71962a5587b8b8f168015aad3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/20220313_130825_png_jpg.rf.4d404815cc69b8ffb98aa6357ff46a0f.jpg,helmet_box_too_large,Helmet covers 28% image,review
+train/20220313_130825_png_jpg.rf.4d404815cc69b8ffb98aa6357ff46a0f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/251_e242244a_9c1c_43d7_a522_29697fcf0273_jpeg_jpg.rf.87b30038fb421fb77095ac839133c489.jpg,helmet_box_too_large,Helmet covers 22% image,review
+train/251_e242244a_9c1c_43d7_a522_29697fcf0273_jpeg_jpg.rf.87b30038fb421fb77095ac839133c489.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/32_fae1fd5f_f479_4801_a111_362b303efae5_jpeg_jpg.rf.18fa6d7307b3dd4507982b43178e5d2a.jpg,helmet_box_too_large,Helmet covers 46% image,review
+train/32_fae1fd5f_f479_4801_a111_362b303efae5_jpeg_jpg.rf.18fa6d7307b3dd4507982b43178e5d2a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/7640_jpg.rf.318db411dbd606c097169ba23a5725c8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/7640_jpg.rf.318db411dbd606c097169ba23a5725c8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/7640_jpg.rf.318db411dbd606c097169ba23a5725c8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_861F51_22-09-2023_15-06-42_640_jpg.rf.bfcf17ec0e286acd4a4d382783302b32.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_861F51_22-09-2023_15-06-42_640_jpg.rf.bfcf17ec0e286acd4a4d382783302b32.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_8685877_22-09-2023_15-04-04_640_jpg.rf.6bdc1609a3cbbb2c72d90223071370bb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86AA01116_22-09-2023_14-51-11_640_jpg.rf.da032d5b6cb7669176b3999dfcead5f4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86B150043_22-09-2023_14-55-19_640_jpg.rf.820664fba73541483fbdecce56720c86.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86B426057_22-09-2023_14-58-54_640_jpg.rf.ed5a1b0140ecd9d71abf582eba6c6069.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C100635_22-09-2023_15-01-56_640_jpg.rf.1f9581039d9124e2607bd8737cfa4687.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C125987_22-09-2023_15-03-37_640_jpg.rf.1bc78639ead68ea7b93425594f119ca7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C134306_22-09-2023_15-08-33_640_jpg.rf.e0c4acf6eca670f15bccf045bfc03879.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C134306_22-09-2023_15-08-33_640_jpg.rf.e0c4acf6eca670f15bccf045bfc03879.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C138546_22-09-2023_14-50-24_640_jpg.rf.393b06c5f31cd3c67a013195687a6029.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C198087_22-09-2023_15-08-26_640_jpg.rf.7b0e4920180ce41fafd83aee52ec7c38.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C7252_22-09-2023_14-54-52_640_jpg.rf.6609834b0eb3d5d913ee9c73b6c55506.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86C75056_22-09-2023_14-51-01_640_jpg.rf.f38ccbd221aa106ccd917c6c44ee5f62.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86K8630_22-09-2023_14-49-49_640_jpg.rf.b688d40ecb0dce0eaa6d6691c887f195.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86K8630_22-09-2023_14-49-49_640_jpg.rf.b688d40ecb0dce0eaa6d6691c887f195.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_new_enhanced_img_86L25953_22-09-2023_14-58-07_640_jpg.rf.96d76b2b0e7444a4eebe02f2c43a9aad.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_8670_22-09-2023_15-25-47_640_jpg.rf.98ab05d3ea159b6c8f3c92546a95dcdb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_8670_22-09-2023_15-25-47_640_jpg.rf.98ab05d3ea159b6c8f3c92546a95dcdb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86A19130_27-09-2023_10-18-59_640_jpg.rf.467f7e6235e779f0bc07554e6fa6331b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86A19130_27-09-2023_10-18-59_640_jpg.rf.467f7e6235e779f0bc07554e6fa6331b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C108207_27-09-2023_10-19-19_640_jpg.rf.a29fcda3677c2ec98f68e755f81195a8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C114457_22-09-2023_15-25-07_640_jpg.rf.719633f2396d4850575d080be05d95a5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C120381_27-09-2023_10-19-25_640_jpg.rf.f6b66b931cb3356e72d14188fdf27540.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C125096_27-09-2023_10-19-27_640_jpg.rf.59dd5154f189ce1a6683e54aa5b1c447.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C1262_27-09-2023_09-59-28_640_jpg.rf.17c47f14861810750b2b1611104b0f47.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C151092_27-09-2023_09-59-28_640_jpg.rf.016aff166192e162eda0e6d5ee8d7db1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C176869_27-09-2023_09-59-44_640_jpg.rf.c7cf0abe037c88f43317c20cada14871.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/area_general_camgtlhp554_plate_traking_new_86C204568_27-09-2023_10-18-42_640_jpg.rf.322f7bd8c5e4c196ac391ebab091244d.jpg,extreme_aspect_ratio,Bike ratio 12.8,review
+train/area_general_camgtlhp554_plate_traking_new_86F52888_27-09-2023_10-19-19_640_jpg.rf.82faea80fb088473afc9eccae19bb961.jpg,extreme_aspect_ratio,Bike ratio 10.1,review
+train/BikesHelmets0_png_jpg.rf.120005a74e80e05d0a6e6fee6a52f271.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets0_png_jpg.rf.120005a74e80e05d0a6e6fee6a52f271.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets0_png_jpg.rf.120005a74e80e05d0a6e6fee6a52f271.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets0_png_jpg.rf.120005a74e80e05d0a6e6fee6a52f271.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets117_png_jpg.rf.6f5a4170bb6123c91f5e6b8ffac41905.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets126_png_jpg.rf.ccb42dd9d33351095f422ebe0866367d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets126_png_jpg.rf.ccb42dd9d33351095f422ebe0866367d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets126_png_jpg.rf.ccb42dd9d33351095f422ebe0866367d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets126_png_jpg.rf.ccb42dd9d33351095f422ebe0866367d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets126_png_jpg.rf.ccb42dd9d33351095f422ebe0866367d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets133_png_jpg.rf.819af403cbdb200b78cd12caeea89497.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets141_png_jpg.rf.a39acc5820df1715ae0fcfa11e18789c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets141_png_jpg.rf.a39acc5820df1715ae0fcfa11e18789c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets146_png_jpg.rf.606459693ac766bc0b0488b1817c743b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets148_png_jpg.rf.e4f1fbcbdb108b8c5b4eb99be5a577ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets148_png_jpg.rf.e4f1fbcbdb108b8c5b4eb99be5a577ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets14_png_jpg.rf.a5d41c8aa36fa0557b5b98e4ee8ee948.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets17_png_jpg.rf.41339dd856c2d269094525ed22c6c2f5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets17_png_jpg.rf.41339dd856c2d269094525ed22c6c2f5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets186_png_jpg.rf.e14bdab02250d770280601f51dfa75c8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets205_png_jpg.rf.53a413e35c79d076ac0c0f564258adc3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets216_png_jpg.rf.9d4ef495754bf2ce356a9f9a595887e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets234_png_jpg.rf.0c3968c4cc66a1f70c5c958428c23b78.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets247_png_jpg.rf.c3184e7d62d7f883f06586dbfdbcad8d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets247_png_jpg.rf.c3184e7d62d7f883f06586dbfdbcad8d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets247_png_jpg.rf.c3184e7d62d7f883f06586dbfdbcad8d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets247_png_jpg.rf.c3184e7d62d7f883f06586dbfdbcad8d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets261_png_jpg.rf.809cc93948105683136ce403154e83b7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets261_png_jpg.rf.809cc93948105683136ce403154e83b7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets272_png_jpg.rf.ea91758ea690cb558c9fc1cc5dc88d42.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets289_png_jpg.rf.e4455d36bd9c5e649aa28097b5b9be73.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets293_png_jpg.rf.1789cfa50c88abc733a092d90ecd302e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets293_png_jpg.rf.1789cfa50c88abc733a092d90ecd302e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets293_png_jpg.rf.1789cfa50c88abc733a092d90ecd302e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets331_png_jpg.rf.63f90bbd3fd896e86aa2013af76d614b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets331_png_jpg.rf.63f90bbd3fd896e86aa2013af76d614b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets339_png_jpg.rf.adb68bd70ba648a09ab92c0b3d40b3a8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets339_png_jpg.rf.adb68bd70ba648a09ab92c0b3d40b3a8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets344_png_jpg.rf.1ac628fd7dda42b9d0510c0ebf491886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets344_png_jpg.rf.1ac628fd7dda42b9d0510c0ebf491886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets344_png_jpg.rf.1ac628fd7dda42b9d0510c0ebf491886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets409_png_jpg.rf.99c10448ce7d4d2ced8a0bc915f4a092.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets409_png_jpg.rf.99c10448ce7d4d2ced8a0bc915f4a092.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets412_png_jpg.rf.4652f2f67830ea610c5c494bdc4f6b76.jpg,helmet_box_too_large,Helmet covers 60% image,review
+train/BikesHelmets412_png_jpg.rf.4652f2f67830ea610c5c494bdc4f6b76.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets425_png_jpg.rf.ae32fbceed747c97531282ae770e7bff.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets425_png_jpg.rf.ae32fbceed747c97531282ae770e7bff.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets428_png_jpg.rf.fc7057b8f24faed71b5a659c2e5e4c1d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets442_png_jpg.rf.4c4cd9147fd45505e3807b5084f2a543.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets442_png_jpg.rf.4c4cd9147fd45505e3807b5084f2a543.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets442_png_jpg.rf.4c4cd9147fd45505e3807b5084f2a543.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets442_png_jpg.rf.6a1a7e110334bd774a604d4b12240202.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets442_png_jpg.rf.6a1a7e110334bd774a604d4b12240202.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets476_png_jpg.rf.180d689300c9c3c8a5d54f4320a20889.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets501_png_jpg.rf.682c957b472718a041a1801047a10775.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets506_png_jpg.rf.40aaee10fb6f9c6499d73012e7bc3df3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets507_png_jpg.rf.9ca2e57f37c2e0b3e85f6aea03bc6f57.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets509_png_jpg.rf.92b69d068c0fdffe55011fce92d4cdd8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets515_png_jpg.rf.a702984c1b7096defb024b0854a0c3da.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets515_png_jpg.rf.a702984c1b7096defb024b0854a0c3da.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets515_png_jpg.rf.a702984c1b7096defb024b0854a0c3da.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets515_png_jpg.rf.a702984c1b7096defb024b0854a0c3da.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets517_png_jpg.rf.1711e842e4a9f0fe59d88baed4d19736.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets517_png_jpg.rf.1711e842e4a9f0fe59d88baed4d19736.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets530_png_jpg.rf.ced8ef79556a00909bfe55061fb283fd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets530_png_jpg.rf.ced8ef79556a00909bfe55061fb283fd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets530_png_jpg.rf.ced8ef79556a00909bfe55061fb283fd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets543_png_jpg.rf.8c9804b159e913701afff65e49518b31.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets545_png_jpg.rf.0526d32521ddaaa1d9a760e83f0d9e71.jpg,helmet_box_too_large,Helmet covers 19% image,review
+train/BikesHelmets545_png_jpg.rf.0526d32521ddaaa1d9a760e83f0d9e71.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets564_png_jpg.rf.a65353ae7f8a990c7b495fb8418bd396.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets565_png_jpg.rf.1233cb5dd9a8a3cb4e0acdb704b948e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets565_png_jpg.rf.1233cb5dd9a8a3cb4e0acdb704b948e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets58_png_jpg.rf.8ad0975408bd90f6d8a61c839aa200bf.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets592_png_jpg.rf.bb71e3e45ef810236ae3046d079cdd8d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets597_png_jpg.rf.e2a083ca7c056a1244dbbb0d7aa93860.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets597_png_jpg.rf.e8c38b129e3ed1b98bb7b209aef6bd74.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets615_png_jpg.rf.711fa2143e85a27b9c851614e6c5d390.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets620_png_jpg.rf.dae00cc3b0e1a11c95335cde58971545.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets620_png_jpg.rf.dae00cc3b0e1a11c95335cde58971545.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets620_png_jpg.rf.dae00cc3b0e1a11c95335cde58971545.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets627_png_jpg.rf.11306552b536e78cf4d073e237581139.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets628_png_jpg.rf.758c3d8a128a45d769257e7bc4719784.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets628_png_jpg.rf.758c3d8a128a45d769257e7bc4719784.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets628_png_jpg.rf.758c3d8a128a45d769257e7bc4719784.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets628_png_jpg.rf.758c3d8a128a45d769257e7bc4719784.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets628_png_jpg.rf.758c3d8a128a45d769257e7bc4719784.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets631_png_jpg.rf.da33f0f9451333cf29df59205bf3cf33.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets633_png_jpg.rf.c2f79e3201c188411a02c7b08be41951.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets652_png_jpg.rf.70b220d90ebb51d34c01d28e5fcbf142.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets652_png_jpg.rf.70b220d90ebb51d34c01d28e5fcbf142.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets665_png_jpg.rf.ba0048ca2eb5fbdd32fb7f755a9e441f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets692_png_jpg.rf.7c489ebfe3ef3551ec33f1a2e1e3b13e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets692_png_jpg.rf.7c489ebfe3ef3551ec33f1a2e1e3b13e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets692_png_jpg.rf.7c489ebfe3ef3551ec33f1a2e1e3b13e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets692_png_jpg.rf.7c489ebfe3ef3551ec33f1a2e1e3b13e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets711_png_jpg.rf.278665f5a95f104a56abef9e2bd3a2f7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets711_png_jpg.rf.6da13b2fba11ddc4941ae6988f9826ef.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets715_png_jpg.rf.5a933de25a321f4a16cce02a90e93554.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets722_png_jpg.rf.3780c87124ceac510638c3ce11f2352f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets729_png_jpg.rf.1f5e3a17413d3f036c5043f83b237d80.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets729_png_jpg.rf.1f5e3a17413d3f036c5043f83b237d80.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets756_png_jpg.rf.fbb43a01c8ae32f776de06705bd29005.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets758_png_jpg.rf.fd6285d1eddc242585d76764c3047de7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets758_png_jpg.rf.fd6285d1eddc242585d76764c3047de7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets78_png_jpg.rf.d36dc1f54faff12f6abfba32db905ea4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets8_png_jpg.rf.e3ae0dbb349b1bcd73549af4338766b5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets8_png_jpg.rf.e3ae0dbb349b1bcd73549af4338766b5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/BikesHelmets94_png_jpg.rf.b57ca9fb47afe7b5b4b3e038ff7a0a7c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/crop_camgtlhp555_extract_13-09-2023_22-01-34_640x640_jpg.rf.0df66df80838bff3c22af1cf714eedef.jpg,extreme_aspect_ratio,Bike ratio 11.1,review
+train/general_camgtlhp555_61M83832_03-10-2023_16-02-36_640_jpg.rf.641a3040b263f3ce79e8bbcbfdcd9682.jpg,extreme_aspect_ratio,Bike ratio 12.2,review
+train/general_camgtlhp555_65A20506_11-09-2023_10-47-01_640_jpg.rf.cfe0711fe96a27d63049fbd0a6888970.jpg,extreme_aspect_ratio,Bike ratio 11.9,review
+train/general_camgtlhp555_6K6206_11-09-2023_15-22-03_640_jpg.rf.46fad2f580ff18d04b15a07deeac036f.jpg,extreme_aspect_ratio,Bike ratio 10.7,review
+train/general_camgtlhp555_86A00278_11-09-2023_13-48-40_640_jpg.rf.b606b701584cfcfa97ea291d562309c2.jpg,extreme_aspect_ratio,Bike ratio 10.5,review
+train/general_camgtlhp555_86A04698_11-09-2023_09-38-12_640_jpg.rf.861c0ba893497a2a33cfdac095929509.jpg,extreme_aspect_ratio,Bike ratio 8.0,review
+train/general_camgtlhp555_86A04698_11-09-2023_09-38-12_640_jpg.rf.861c0ba893497a2a33cfdac095929509.jpg,extreme_aspect_ratio,Bike ratio 11.6,review
+train/general_camgtlhp555_86A19287_11-09-2023_14-20-32_640_jpg.rf.4944e2b5fa3a40049733f8ab90cb2101.jpg,extreme_aspect_ratio,Bike ratio 11.9,review
+train/general_camgtlhp555_86A24617_11-09-2023_14-55-48_640_jpg.rf.4454e419ef09a1df50fd1fefd2bb2696.jpg,extreme_aspect_ratio,Bike ratio 10.9,review
+train/general_camgtlhp555_86B1250_11-09-2023_10-50-12_640_jpg.rf.6bed4dc9035b192a9d59099b810f994e.jpg,extreme_aspect_ratio,Bike ratio 11.1,review
+train/general_camgtlhp555_86B30793_29-09-2023_20-20-34_640_jpg.rf.59576c36cdd8f0a27b52bb9ea3f12673.jpg,extreme_aspect_ratio,Bike ratio 8.1,review
+train/general_camgtlhp555_86B38009_11-09-2023_09-43-05_640_jpg.rf.e4951bdad0dd23592d14b12385d3cb23.jpg,extreme_aspect_ratio,Car ratio 8.8,review
+train/general_camgtlhp555_86B446137_11-09-2023_13-53-13_640_jpg.rf.b824cc8887848429995dc9bb48c409ca.jpg,extreme_aspect_ratio,Bike ratio 9.9,review
+train/general_camgtlhp555_86C108391_11-09-2023_20-22-57_640_jpg.rf.e030d06d1ed32906212c526831ce20e6.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+train/general_camgtlhp555_86C116175_11-09-2023_13-52-25_640_jpg.rf.a7820f28fea914c4b76aae7293ee55ab.jpg,extreme_aspect_ratio,Bike ratio 8.0,review
+train/general_camgtlhp555_86C134097_11-09-2023_14-56-28_640_jpg.rf.668d87973bfb044820a5752655a1187f.jpg,extreme_aspect_ratio,Bike ratio 8.9,review
+train/general_camgtlhp555_86C164372_11-09-2023_10-02-09_640_jpg.rf.182edfd6e07b438dface2882990fab1d.jpg,extreme_aspect_ratio,Bike ratio 14.1,review
+train/general_camgtlhp555_86C1646_11-09-2023_11-47-59_640_jpg.rf.23d1bfb5006adfd39a5e83b2836dd99b.jpg,extreme_aspect_ratio,Bike ratio 8.8,review
+train/general_camgtlhp555_86C174741_11-09-2023_13-49-40_640_jpg.rf.6d3a28dc5e3dcc6f81bc711bf3f81776.jpg,extreme_aspect_ratio,Bike ratio 13.5,review
+train/general_camgtlhp555_86C183793_11-09-2023_09-11-46_640_jpg.rf.c63c1b8f1ad4bc2ffbc8ed925bad3359.jpg,extreme_aspect_ratio,Bike ratio 9.8,review
+train/general_camgtlhp555_86C190165_12-09-2023_09-40-33_640_jpg.rf.835dc9ed76b5e6f1c3e7e89519bccb47.jpg,extreme_aspect_ratio,Bike ratio 11.8,review
+train/general_camgtlhp555_86C190925_12-09-2023_07-50-52_640_jpg.rf.eaa03f0ecda7dca553bc03545b0616e6.jpg,extreme_aspect_ratio,Bike ratio 10.2,review
+train/general_camgtlhp555_86C1911_12-09-2023_09-28-32_640_jpg.rf.8fae9eee3d518d7e08f9b5ee54ebb718.jpg,extreme_aspect_ratio,Bike ratio 8.3,review
+train/general_camgtlhp555_86C19405_11-09-2023_11-49-06_640_jpg.rf.8baa7a15927d76d570d4f59b02a5f093.jpg,extreme_aspect_ratio,Bike ratio 10.5,review
+train/general_camgtlhp555_86C19657_11-09-2023_10-20-32_640_jpg.rf.f0fe1c2fbc6af219aa0b4d7c05e129b9.jpg,extreme_aspect_ratio,Bike ratio 8.9,review
+train/general_camgtlhp555_86C198783_12-09-2023_08-04-24_640_jpg.rf.f5aed9012f9a7c3469bb39551637bd66.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+train/general_camgtlhp555_86C20113_11-09-2023_17-50-06_640_jpg.rf.b8bc7eaa1d67dd49ffe3edc156ff80a2.jpg,extreme_aspect_ratio,Bike ratio 10.5,review
+train/general_camgtlhp555_86C203395_12-09-2023_09-38-19_640_jpg.rf.2cfe2bcc8c7cf0ae457c534910cc6da9.jpg,extreme_aspect_ratio,Car ratio 8.8,review
+train/general_camgtlhp555_86F508_12-09-2023_09-26-03_640_jpg.rf.d1daafeb722c036e13fedd0a95becddf.jpg,extreme_aspect_ratio,Bike ratio 17.1,review
+train/general_camgtlhp555_86H0658_11-09-2023_14-01-25_640_jpg.rf.0e97554b56452afa8bb903b79521565a.jpg,extreme_aspect_ratio,Bus ratio 9.2,review
+train/general_camgtlhp555_86K79756_11-09-2023_15-17-17_640_jpg.rf.f4876c31561f4d6605d7602deebb5f90.jpg,extreme_aspect_ratio,Bike ratio 16.8,review
+train/general_camgtlhp555_86K79756_11-09-2023_15-17-17_640_jpg.rf.f4876c31561f4d6605d7602deebb5f90.jpg,extreme_aspect_ratio,Bike ratio 10.3,review
+train/general_camgtlhp555_86K83617_11-09-2023_08-44-37_640_jpg.rf.24196487073c397360c5aae0298f2d48.jpg,extreme_aspect_ratio,Car ratio 8.5,review
+train/general_camgtlhp555_86K99798_12-09-2023_08-22-47_640_jpg.rf.f683e9198298e4175ec640eb97c15331.jpg,extreme_aspect_ratio,Bike ratio 14.3,review
+train/general_camgtlhp555_93B00312_11-09-2023_14-57-20_640_jpg.rf.3ef288cdb30ebcc6835b4a63c9a461a8.jpg,extreme_aspect_ratio,Bike ratio 11.2,review
+train/general_camgtlhp555_damdong_11-09-2023_08-53-56_640_jpg.rf.596caddf4503e99834810e77af70f882.jpg,extreme_aspect_ratio,Bike ratio 14.2,review
+train/general_camgtlhp555_damdong_11-09-2023_08-59-35_640_jpg.rf.b38519f070ac4a7118165b7c4ad3ebb2.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+train/general_camgtlhp555_damdong_11-09-2023_09-07-35_640_jpg.rf.a46cb679ed91a58dce1f40576881e05d.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_camgtlhp555_damdong_11-09-2023_09-11-33_640_jpg.rf.cc927d4798facb063842429414463d60.jpg,extreme_aspect_ratio,Bike ratio 8.1,review
+train/general_camgtlhp555_damdong_11-09-2023_09-11-38_640_jpg.rf.9b0c0ed10a88cc56a78e8ffeec6d7c8a.jpg,extreme_aspect_ratio,Bike ratio 11.0,review
+train/general_camgtlhp555_damdong_11-09-2023_09-13-58_640_jpg.rf.3f17d4697824e1f595b54ef8bf539ab2.jpg,extreme_aspect_ratio,Bike ratio 10.6,review
+train/general_camgtlhp555_damdong_11-09-2023_09-30-03_640_jpg.rf.00d1769c0a863662b7b7f24d1391a1b2.jpg,extreme_aspect_ratio,Bike ratio 15.9,review
+train/general_camgtlhp555_damdong_11-09-2023_09-42-42_640_jpg.rf.5c9f2fba2ba9f92ffad24589877822e3.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_camgtlhp555_damdong_11-09-2023_09-52-25_640_jpg.rf.a9850910e742b6df231ec33494a54bee.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+train/general_camgtlhp555_damdong_11-09-2023_10-01-13_640_jpg.rf.6651d52f48e514fab79e9bfb002d50f0.jpg,extreme_aspect_ratio,Bike ratio 14.8,review
+train/general_camgtlhp555_damdong_11-09-2023_10-19-33_640_jpg.rf.837dbe886aa9d85a70236bacd961ab89.jpg,extreme_aspect_ratio,Bike ratio 9.0,review
+train/general_camgtlhp555_damdong_11-09-2023_10-44-39_640_jpg.rf.ce8813e8f0a201cb2bdef1afdfae8d38.jpg,extreme_aspect_ratio,Car ratio 8.9,review
+train/general_camgtlhp555_damdong_11-09-2023_10-46-48_640_jpg.rf.1e20d17a6f5f55a6815d7350488a0075.jpg,extreme_aspect_ratio,Bike ratio 11.5,review
+train/general_camgtlhp555_damdong_11-09-2023_10-46-55_640_jpg.rf.bbf62bc6723c559958cd6107974cbd12.jpg,extreme_aspect_ratio,Bike ratio 12.8,review
+train/general_camgtlhp555_damdong_11-09-2023_10-52-36_640_jpg.rf.516f758451eba3d4a615e46dfaca33db.jpg,extreme_aspect_ratio,Bike ratio 11.3,review
+train/general_camgtlhp555_damdong_11-09-2023_10-53-14_640_jpg.rf.48955b4bd826d4c812a720b5330473ca.jpg,extreme_aspect_ratio,Bike ratio 8.4,review
+train/general_camgtlhp555_damdong_11-09-2023_12-05-09_640_jpg.rf.89ec257e07841cc7b201a58457059624.jpg,extreme_aspect_ratio,Bike ratio 8.7,review
+train/general_camgtlhp555_damdong_11-09-2023_12-18-45_640_jpg.rf.30dc7c1f6a3432ca108bad54aa51922e.jpg,extreme_aspect_ratio,Bike ratio 11.3,review
+train/general_camgtlhp555_damdong_11-09-2023_12-49-09_640_jpg.rf.20d647638482bdffb0f15738c83fb668.jpg,extreme_aspect_ratio,Bike ratio 9.0,review
+train/general_camgtlhp555_damdong_11-09-2023_17-53-18_640_jpg.rf.0f4234691dc103816989205f6f1247d0.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+train/general_camgtlhp555_damdong_11-09-2023_17-55-49_640_jpg.rf.f08ba0c098f521a82770e3ad7fe8294c.jpg,extreme_aspect_ratio,Bike ratio 8.6,review
+train/general_camgtlhp555_plate_new_enhanced_img_6C2881_16-09-2023_09-27-08_640_jpg.rf.da23bb216ca6282383c84d5fc0e4226c.jpg,extreme_aspect_ratio,Bike ratio 11.4,review
+train/general_camgtlhp555_plate_new_enhanced_img_86B344018_16-09-2023_09-36-02_640_jpg.rf.69a5637f0e3da75bb8dcb4d59f84a7e1.jpg,extreme_aspect_ratio,Car ratio 8.6,review
+train/general_camgtlhp555_plate_new_enhanced_img_86C136926_16-09-2023_09-09-57_640_jpg.rf.4a0c36eeed5b291582976e03e86052f2.jpg,extreme_aspect_ratio,Bike ratio 10.7,review
+train/general_camgtlhp555_plate_new_enhanced_img_86C168508_16-09-2023_09-06-52_640_jpg.rf.b1b05ba33baf5cc246b46df696ed7ae7.jpg,extreme_aspect_ratio,Bike ratio 8.9,review
+train/general_camgtlhp555_plate_new_enhanced_img_86C211846_16-09-2023_09-32-56_640_jpg.rf.886b3c26395ae93963c7ba8ddb96daf0.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+train/general_camgtlhp555_plate_new_enhanced_img_86C213094_16-09-2023_09-08-32_640_jpg.rf.c481171770a4f36c1499cb6bdc33efdf.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+train/general_camgtlhp555_plate_new_enhanced_img_86D101080_16-09-2023_09-28-39_640_jpg.rf.120ee3783b86503ef04072375741532c.jpg,extreme_aspect_ratio,Car ratio 10.5,review
+train/general_camgtlhp555_plate_new_enhanced_img_86D30243_16-09-2023_09-08-42_640_jpg.rf.9d698e91597d26a5d84d219004a172a1.jpg,extreme_aspect_ratio,Bike ratio 8.8,review
+train/general_hubbacninh_43F15489_05-10-2023_18-28-57_640_jpg.rf.d81e794174a37b98d282c75bcdd6a76a.jpg,extreme_aspect_ratio,Bike ratio 9.6,review
+train/general_hubbacninh_43H13272_05-10-2023_18-28-57_640_jpg.rf.088d9ac1962923cca8f2665e10f23d33.jpg,extreme_aspect_ratio,Bike ratio 9.6,review
+train/general_hubbacninh_9E105846_05-10-2023_18-29-35_640_jpg.rf.73801fd22f31eeed0f97b8c8b83dc24d.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+train/general_kdcbenloi555_86A14020_38_06-05-2023_11-06-23_640_jpg.rf.ddf84bb332691098af2157bedce7f822.jpg,extreme_aspect_ratio,Truck ratio 9.1,review
+train/general_namha556_51048103_28-09-2023_10-50-48_640_jpg.rf.2737d5f617b750398b5268f0255c933e.jpg,extreme_aspect_ratio,Truck ratio 8.4,review
+train/general_namha556_51K05380_05-10-2023_07-21-43_640_jpg.rf.0d674b88b5a0c97d0d696a9b03903e46.jpg,extreme_aspect_ratio,Car ratio 9.0,review
+train/general_namha556_52186667_28-09-2023_10-38-55_640_jpg.rf.1537a634ebe34b3083560aa5f20e66dc.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+train/general_namha556_60C55627_05-10-2023_15-11-25_640_jpg.rf.7d47a6891d291453e11af7a9676f0da8.jpg,extreme_aspect_ratio,Bus ratio 11.8,review
+train/general_namha556_60H06065_28-09-2023_10-45-23_640_jpg.rf.664407810d75890f1dd468fb0cf40568.jpg,extreme_aspect_ratio,Truck ratio 11.0,review
+train/general_namha556_61C15845_05-10-2023_16-15-43_640_jpg.rf.d518f095f1fe2b4c3f45b8f5bd9b8a6b.jpg,extreme_aspect_ratio,Bike ratio 8.1,review
+train/general_namha556_86374_28-09-2023_10-40-27_640_jpg.rf.102bbd734f1df31a4ae200779a44fb3e.jpg,extreme_aspect_ratio,Bike ratio 8.7,review
+train/general_namha556_86A19563_28-09-2023_10-43-23_640_jpg.rf.e6aae65587e2d225cc842b47a63f20d3.jpg,extreme_aspect_ratio,Truck ratio 12.2,review
+train/general_namha556_86B84011_05-10-2023_17-02-36_640_jpg.rf.1830924086194842f15b940a0541be23.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+train/general_namha556_86F00029_05-10-2023_07-59-52_640_jpg.rf.c3c6354e47e0485cd97e87e50c949bd1.jpg,extreme_aspect_ratio,Bike ratio 9.6,review
+train/general_namha556_BOH06065_28-09-2023_10-45-23_640_jpg.rf.bc97c25da990e468b3524b3302621961.jpg,extreme_aspect_ratio,Truck ratio 8.3,review
+train/general_namha557_32561D54_06-10-2023_09-32-35_640_jpg.rf.130dae785c3ad8aa80d0bc0cc8039d77.jpg,extreme_aspect_ratio,Bike ratio 11.7,review
+train/general_namha557_49772A87_06-10-2023_09-11-56_640_jpg.rf.fb7d3c8ee25ceec44f28a1199126ac0b.jpg,extreme_aspect_ratio,Bike ratio 10.9,review
+train/general_namha557_49C24860_11-09-2023_10-17-18_640_jpg.rf.237bc6e2260f91a30de0b16a9c01c82c.jpg,extreme_aspect_ratio,Bike ratio 8.3,review
+train/general_namha557_60F01672_06-10-2023_07-15-45_640_jpg.rf.03265de339ba3ff5e3f471ff6cf70a93.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+train/general_namha557_60F275729_06-10-2023_08-28-22_640_jpg.rf.6d3f3468f8f959a555d877ffcc4284fd.jpg,extreme_aspect_ratio,Bike ratio 11.2,review
+train/general_namha557_60H03564_06-10-2023_06-58-39_640_jpg.rf.b0fd698a1b19f57944e7c435c926c1ea.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+train/general_namha557_60H06016_06-10-2023_07-36-38_640_jpg.rf.3fb7074f5fd7067e1ec0087fdcc302e2.jpg,extreme_aspect_ratio,Bike ratio 10.9,review
+train/general_namha557_60H517630_06-10-2023_07-47-26_640_jpg.rf.6ff2b73ed9d82875ffbb5f30fe49a345.jpg,extreme_aspect_ratio,Bike ratio 10.2,review
+train/general_namha557_60H518946_06-10-2023_09-55-03_640_jpg.rf.452ce711ee70c92c2197a01fbee51311.jpg,extreme_aspect_ratio,Truck ratio 17.1,review
+train/general_namha557_60H51894_06-10-2023_09-55-03_640_jpg.rf.1947fcbfb14d787762b696977851aad4.jpg,extreme_aspect_ratio,Truck ratio 13.5,review
+train/general_namha557_60K18255_06-10-2023_07-46-07_640_jpg.rf.fedea8b65e706b7f5d640fb3d45693b4.jpg,extreme_aspect_ratio,Bike ratio 13.6,review
+train/general_namha557_60T26290_06-10-2023_07-47-56_640_jpg.rf.2a0fbcc77a91aa8ca7934f35bb036878.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_namha557_60X60014_06-10-2023_07-47-46_640_jpg.rf.bee84cc68da40ef244ad5cd05453c8c1.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_namha557_60Y27282_06-10-2023_07-47-25_640_jpg.rf.a72ab8558477e4385c47edea41784d76.jpg,extreme_aspect_ratio,Bike ratio 11.0,review
+train/general_namha557_61D01267_06-10-2023_07-45-49_640_jpg.rf.cfcf5f6ef82819e2b0c5e097540722ee.jpg,extreme_aspect_ratio,Bike ratio 11.2,review
+train/general_namha557_61L63976_06-10-2023_06-43-27_640_jpg.rf.0f6b26e83a88980e1808a0d42ae40a69.jpg,extreme_aspect_ratio,Bike ratio 8.3,review
+train/general_namha557_62A10519_11-09-2023_14-28-33_640_jpg.rf.12dd4517b063acfc3a6922b7927bd6bc.jpg,extreme_aspect_ratio,Bike ratio 10.3,review
+train/general_namha557_63A24343_06-10-2023_09-54-53_640_jpg.rf.c57b62f7456f2a5c2dccd09e51345523.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+train/general_namha557_64K126698_06-10-2023_09-07-41_640_jpg.rf.a82b8e0540acc7b74b57d8b406138579.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_namha557_72C01925_06-10-2023_07-47-16_640_jpg.rf.1a8937611e852118dd133bd003b751bc.jpg,extreme_aspect_ratio,Bike ratio 11.4,review
+train/general_namha557_76F134796_06-10-2023_07-47-25_640_jpg.rf.876dfc66c6ed717701602da92168088a.jpg,extreme_aspect_ratio,Bike ratio 11.2,review
+train/general_namha557_80A65092_06-10-2023_05-38-27_640_jpg.rf.ac69d3f5045597f79b21be7a92d6f194.jpg,extreme_aspect_ratio,Bike ratio 12.0,review
+train/general_namha557_86B264517_06-10-2023_07-46-28_640_jpg.rf.5a98da4f59b0766821a410572cf898a8.jpg,extreme_aspect_ratio,Bike ratio 13.4,review
+train/general_namha557_86B802452_06-10-2023_07-48-50_640_jpg.rf.f40ccfabf5f1830ef81a0f13f56c1bca.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+train/general_namha557_86B80245_06-10-2023_07-48-53_640_jpg.rf.ebb95960cd0138dfe2712e28b549b693.jpg,extreme_aspect_ratio,Bike ratio 9.7,review
+train/general_namha557_86B823023_06-10-2023_07-48-32_640_jpg.rf.b510c62e0ee9827b1caa155a1398134f.jpg,extreme_aspect_ratio,Bike ratio 10.1,review
+train/general_namha557_86B830861_06-10-2023_07-47-26_640_jpg.rf.9297537415b27693c02c56618b86db57.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+train/general_namha557_86B841975_06-10-2023_07-35-44_640_jpg.rf.84bb73f0abf9de6bcc11c5dea255d23e.jpg,extreme_aspect_ratio,Bike ratio 10.2,review
+train/general_namha557_86B846242_06-10-2023_07-48-14_640_jpg.rf.3bba4411af20922450b255ae4d7cdf17.jpg,extreme_aspect_ratio,Bike ratio 9.2,review
+train/general_namha557_86B847056_06-10-2023_07-58-33_640_jpg.rf.0d82d91b27b33c188559bff22232b8f4.jpg,extreme_aspect_ratio,Bike ratio 10.7,review
+train/general_namha557_86B867825_06-10-2023_06-11-35_640_jpg.rf.6a153ed0133731f8fd2fafafd3ce5618.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+train/general_namha557_86B872742_06-10-2023_07-46-52_640_jpg.rf.c39d05a0549406de83fd2b7dcdeda2dc.jpg,extreme_aspect_ratio,Bike ratio 9.9,review
+train/general_namha557_86B872778_06-10-2023_07-35-31_640_jpg.rf.8e8365be258e9dc29eb5378b9bcc8f00.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+train/general_namha557_86C14245_06-10-2023_07-48-41_640_jpg.rf.856163d048bd95d622a53afec18f4d63.jpg,extreme_aspect_ratio,Bike ratio 11.4,review
+train/general_namha557_86C17738_29-09-2023_11-37-18_640_jpg.rf.b2b7ecb14744a0ec21274756b61ce486.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+train/general_namha557_86F73454_06-10-2023_09-02-51_640_jpg.rf.7f152493b1b738ffa8293354584f44d2.jpg,extreme_aspect_ratio,Bike ratio 8.4,review
+train/general_Test_camgtlhp555__11-09-2023_11-24-59_640_jpg.rf.e02dca95b902b8a68c9252d30cb98618.jpg,extreme_aspect_ratio,Bike ratio 13.8,review
+train/Image_23xe_container_640_jpg.rf.2cb1addab8e0889b8ab183590693f9ec.jpg,box_too_large,Truck covers 93% image,review
+train/Image_2xe_tai_van_640_jpg.rf.51a396c8d4117e4cd2f802bc0f9f2370.jpg,box_too_large,Car covers 93% image,review
+train/Image_39640_jpg.rf.fdbd458994b796252d087f729a0db68e.jpg,extreme_aspect_ratio,Car ratio 9.4,review
+train/Image_51_640_jpg.rf.788baaf166f7a1363c76f3553ed71e27.jpg,box_too_large,Bus covers 99% image,review
+train/Image_56xe_ba_gac_640_jpg.rf.2d23a7438781af64bf477f5635ff13a5.jpg,box_too_large,Truck covers 100% image,review
+train/Image_58xe_ba_gac_640_jpg.rf.b4596b31de99eae7a4c98dd99922072d.jpg,box_too_large,Truck covers 91% image,review
+train/Image_72xe_tai_van_640_jpg.rf.4711a0c601e86b156239b9947bf3db69.jpg,box_too_large,Car covers 91% image,review
+train/Image_93_640_jpg.rf.8ccd153b4c858c88c68e6e9f01c7bccc.jpg,box_too_large,Bus covers 98% image,review
+train/train104_jpg.rf.3728aabb161e4d82344a2079b85967e7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train104_jpg.rf.3728aabb161e4d82344a2079b85967e7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train125_jpg.rf.beb23095eec9101ddf7920ae03ec4d30.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train165_jpg.rf.a56e1496e221a5974d05d18f4083deb6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train1_jpg.rf.4c0744cb1638a166f163efb1e7776e3e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train1_jpg.rf.4c0744cb1638a166f163efb1e7776e3e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train23_jpg.rf.31bb363e169baf7b8af4ec95ff4803e1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train23_jpg.rf.31bb363e169baf7b8af4ec95ff4803e1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train23_jpg.rf.31bb363e169baf7b8af4ec95ff4803e1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train324_jpg.rf.dc708bc96877b07c5d6a33acb06e406a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train356_jpg.rf.54feb3e47aa75b841eeb47190a6e28d6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train356_jpg.rf.54feb3e47aa75b841eeb47190a6e28d6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train373_jpg.rf.8d331731173ab13e074c6caea268b90c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train373_jpg.rf.8d331731173ab13e074c6caea268b90c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train387_jpg.rf.3a6622617f84b4c042ddecfc2738dc82.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train415_jpg.rf.65f2596ad77f1c53a70b45438e94c9a3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train426_jpg.rf.e871ef93d42476e90d8034dda715e8c2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train426_jpg.rf.e871ef93d42476e90d8034dda715e8c2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train434_jpg.rf.451ce88d4c21da60dbce6ecfd18da2ba.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train451_jpg.rf.d1ede9e09459da1cd90d74006fc4b928.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train464_jpg.rf.a306878b6e9cdccd230bab823ff9523f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train465_jpg.rf.d04dabe3eb86db24975a62f0bdb12b91.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train467_jpg.rf.c2edb985f6852250dfad8c6d149da10d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train467_jpg.rf.c2edb985f6852250dfad8c6d149da10d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train467_jpg.rf.c2edb985f6852250dfad8c6d149da10d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train467_jpg.rf.c2edb985f6852250dfad8c6d149da10d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train484_jpg.rf.251090d46b83fc0799dc1d99cbc8f0a2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train499_jpg.rf.fd83a00c12af42c2ebb69219f536932a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train527_jpg.rf.6277d0a4985a6dd11e260a39163cba91.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train532_jpg.rf.e130c826f384160e3dc545c308fcf1df.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train535_jpg.rf.b9a1f512875c6bbe2b7188b9cf52195b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train535_jpg.rf.d6ae7bf2bdfd6a8ec99f14e9ab7e365d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train570_jpg.rf.c41998305de7e5778844c6eccaa6809a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train603_jpg.rf.760dc146a10d70917751c182c4bac04d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train605_jpg.rf.cbb2f97ad134c165a69809f53d82406a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train620_jpg.rf.347c4560648d982939d32b352c4ce57c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train623_jpg.rf.ba17f6290c489d2222da8a4cc9b744b2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/train62_jpg.rf.335b1794e6e6d20b8cca83bf57fd3f44.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val31_jpg.rf.78d2377d7079ca1f41309989fba04c34.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val49_jpg.rf.470526dedfdf0fcfe5063a08d7538b42.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val5_jpg.rf.9af4d98076a6b03f0bf59f8c9b40b996.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val5_jpg.rf.9af4d98076a6b03f0bf59f8c9b40b996.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val7_jpg.rf.1d303c4ef1736c61837fba3297e4b083.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+train/val7_jpg.rf.1d303c4ef1736c61837fba3297e4b083.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/0-280649-3-137-1-91677324687_jpg.rf.d835125edd03777461866c51d385a4e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/0-280649-3-146-1-104367430943_jpg.rf.ede2eeec89617dbdec85d18d5dd02b2b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/101_ae205f04_d8f3_4f50_85ca_653faef8dcee_jpeg_jpg.rf.11154c576cfdc7cc6952f88dea2e3a89.jpg,helmet_box_too_large,Helmet covers 23% image,review
+valid/101_ae205f04_d8f3_4f50_85ca_653faef8dcee_jpeg_jpg.rf.11154c576cfdc7cc6952f88dea2e3a89.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/103_jpg.rf.0df88a22bef548b6e1eb3e08d8e4c178.jpg,helmet_box_too_large,Helmet covers 54% image,review
+valid/103_jpg.rf.0df88a22bef548b6e1eb3e08d8e4c178.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/104_492af026_007e_4b1a_86c0_bd6edde572a9_jpeg_jpg.rf.e4c091875645214c9f5e7f443d9c7cfe.jpg,helmet_box_too_large,Helmet covers 36% image,review
+valid/104_492af026_007e_4b1a_86c0_bd6edde572a9_jpeg_jpg.rf.e4c091875645214c9f5e7f443d9c7cfe.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/104_492af026_007e_4b1a_86c0_bd6edde572a9_jpeg_jpg.rf.e904262032d4c68e57f4a3cd7cd21dcb.jpg,helmet_box_too_large,Helmet covers 39% image,review
+valid/104_492af026_007e_4b1a_86c0_bd6edde572a9_jpeg_jpg.rf.e904262032d4c68e57f4a3cd7cd21dcb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/106_e55259f6_c13e_4b7d_a2a3_de0c70f00f5f_jpeg_jpg.rf.b0058d94ca2a9ad37e5af6b506409f02.jpg,helmet_box_too_large,Helmet covers 28% image,review
+valid/106_e55259f6_c13e_4b7d_a2a3_de0c70f00f5f_jpeg_jpg.rf.b0058d94ca2a9ad37e5af6b506409f02.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/111_jpg.rf.75bb49175a55f06e0da63313db1ed0e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/111_jpg.rf.75bb49175a55f06e0da63313db1ed0e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/111_jpg.rf.75bb49175a55f06e0da63313db1ed0e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/133_ca666474_ade6_4004_b93f_b59c8ac93dcd_jpeg_jpg.rf.1ed198adf3505b10391a017af3785f03.jpg,helmet_box_too_large,Helmet covers 18% image,review
+valid/133_ca666474_ade6_4004_b93f_b59c8ac93dcd_jpeg_jpg.rf.1ed198adf3505b10391a017af3785f03.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/140_325f170d_a4bc_4a67_93f4_7272a1343543_jpeg_jpg.rf.e41e222933c11577f22d66b72f688474.jpg,helmet_box_too_large,Helmet covers 16% image,review
+valid/140_325f170d_a4bc_4a67_93f4_7272a1343543_jpeg_jpg.rf.e41e222933c11577f22d66b72f688474.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/141_1e67f838_ad98_4153_9904_e18bc1954631_jpeg_jpg.rf.13c05674efadea2b18466d0d63881afd.jpg,helmet_box_too_large,Helmet covers 17% image,review
+valid/141_1e67f838_ad98_4153_9904_e18bc1954631_jpeg_jpg.rf.13c05674efadea2b18466d0d63881afd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/151_274f0b35_6dd6_433f_acc8_b096919c8c4c_jpeg_jpg.rf.e4658b3a765053fb3e67f38b0a0efef4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/1635579225845-4f0f9_png_jpg.rf.4a217280d77d47faa84863e1b2f812c7.jpg,helmet_box_too_large,Helmet covers 35% image,review
+valid/1635579225845-4f0f9_png_jpg.rf.4a217280d77d47faa84863e1b2f812c7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/190_94684dbd_b3cf_44b9_85e6_b5030b8ae3b4_jpeg_jpg.rf.ce59029bf14b8ff9866ca8e5a122e5d9.jpg,helmet_box_too_large,Helmet covers 83% image,review
+valid/190_94684dbd_b3cf_44b9_85e6_b5030b8ae3b4_jpeg_jpg.rf.ce59029bf14b8ff9866ca8e5a122e5d9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/21_jpg.rf.ef40723e951169a4d04326202b829c06.jpg,helmet_box_too_large,Helmet covers 80% image,review
+valid/21_jpg.rf.ef40723e951169a4d04326202b829c06.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/221_80dec70f_9d11_44aa_a90b_4e4459f9d756_jpeg_jpg.rf.d87735ae08bf4e3b47b5d3f19f4cf2c0.jpg,helmet_box_too_large,Helmet covers 28% image,review
+valid/221_80dec70f_9d11_44aa_a90b_4e4459f9d756_jpeg_jpg.rf.d87735ae08bf4e3b47b5d3f19f4cf2c0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/264_temp_16378316166483view_jpg.rf.ce1e3d487065d4337b4072c9e0762b2b.jpg,helmet_box_too_large,Helmet covers 19% image,review
+valid/264_temp_16378316166483view_jpg.rf.ce1e3d487065d4337b4072c9e0762b2b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/26_jpg.rf.39c1f8d7b964229bf2fa9308aea05598.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/26_jpg.rf.39c1f8d7b964229bf2fa9308aea05598.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/26_jpg.rf.39c1f8d7b964229bf2fa9308aea05598.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/area_general_camgtlhp554_plate_new_enhanced_img_85C779_22-09-2023_14-54-16_640_jpg.rf.bc17143136801dbb43fc25133503f3e8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/area_general_camgtlhp554_plate_new_enhanced_img_86C214049_22-09-2023_14-53-53_640_jpg.rf.a4169d6ff899dfa6c69c1daaa2b78403.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/area_general_camgtlhp554_plate_traking_new_86H94049_22-09-2023_15-25-26_640_jpg.rf.8c3620ba1717d1c4be8a87c715964b4f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets104_png_jpg.rf.5fc5811499a399cc917af73a9b1b7f5b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets104_png_jpg.rf.5fc5811499a399cc917af73a9b1b7f5b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets104_png_jpg.rf.a0bebeded272adbbf7d637c24ad260c0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets104_png_jpg.rf.a0bebeded272adbbf7d637c24ad260c0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets134_png_jpg.rf.a07b1056b669bde8d1178d9174616afc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets134_png_jpg.rf.a07b1056b669bde8d1178d9174616afc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets134_png_jpg.rf.a07b1056b669bde8d1178d9174616afc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets134_png_jpg.rf.a07b1056b669bde8d1178d9174616afc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets134_png_jpg.rf.a07b1056b669bde8d1178d9174616afc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets147_png_jpg.rf.4419f3e69ad83630c2dc84c6f077c11d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets16_png_jpg.rf.a98664c57fe2dd5b5df4d100c85e3801.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets16_png_jpg.rf.a98664c57fe2dd5b5df4d100c85e3801.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets16_png_jpg.rf.a98664c57fe2dd5b5df4d100c85e3801.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets16_png_jpg.rf.a98664c57fe2dd5b5df4d100c85e3801.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets177_png_jpg.rf.f8f71a456d48ed9677a541bdaa4b0853.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets178_png_jpg.rf.a63c18f3e89d8009b6c8ebd1d823dca6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets178_png_jpg.rf.a63c18f3e89d8009b6c8ebd1d823dca6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets185_png_jpg.rf.40ab65fdd9d629483c878e51c7a4e3a1.jpg,helmet_box_too_large,Helmet covers 19% image,review
+valid/BikesHelmets185_png_jpg.rf.40ab65fdd9d629483c878e51c7a4e3a1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets185_png_jpg.rf.40ab65fdd9d629483c878e51c7a4e3a1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets227_png_jpg.rf.1e3c641c6f28001be03c9edfb14fb50c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets227_png_jpg.rf.f593db176bb6a30150708785312672ce.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets240_png_jpg.rf.c0c7b49cd3edda0600c49cbec2f36f60.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets244_png_jpg.rf.93eb076ca9da91812d54dcb374058856.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets244_png_jpg.rf.93eb076ca9da91812d54dcb374058856.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets249_png_jpg.rf.e620737fbd4b7ead5ed34c349999c38c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets255_png_jpg.rf.bef7f43cfb1974c7fea8fb2b17599df2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets255_png_jpg.rf.bef7f43cfb1974c7fea8fb2b17599df2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets290_png_jpg.rf.9cf2368fe23dd117ce18cbbb2bba19e0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets299_png_jpg.rf.8fcebf0b1eafb3bc6ef901546d174845.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets307_png_jpg.rf.8d5feb70795d4252fd734ef57711605f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets309_png_jpg.rf.6a589b87c8a4b7e5dfffabcfe7e6741b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets313_png_jpg.rf.e0f8628a8144e653f2fab85ac083c79a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets316_png_jpg.rf.f63a305b5d37bcdd838e190e5fc4b450.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets323_png_jpg.rf.c66db619f283dde3e3fd6b30a5fb8699.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets338_png_jpg.rf.b0d8ec3258ab473d470caa23a2877512.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets338_png_jpg.rf.b0d8ec3258ab473d470caa23a2877512.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets338_png_jpg.rf.b0d8ec3258ab473d470caa23a2877512.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets346_png_jpg.rf.d363e87a3bffd4dac461782e5ff0729b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets351_png_jpg.rf.71f0c0dce90434380f085ba01287edf3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets354_png_jpg.rf.f36b4f139b18961892c8813d0789f95e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets360_png_jpg.rf.f2d32b9d5f12b2dda176e5bd6e79a4e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets360_png_jpg.rf.f2d32b9d5f12b2dda176e5bd6e79a4e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets360_png_jpg.rf.f2d32b9d5f12b2dda176e5bd6e79a4e3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets429_png_jpg.rf.850a9490bb89da08731e28f02bf0ec9f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets43_png_jpg.rf.8ac6d82b937f82e38bdcf8e07c212285.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets443_png_jpg.rf.3291d780c32313f30aabc1865f14123f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets443_png_jpg.rf.3291d780c32313f30aabc1865f14123f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets443_png_jpg.rf.3291d780c32313f30aabc1865f14123f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets443_png_jpg.rf.3291d780c32313f30aabc1865f14123f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets443_png_jpg.rf.3291d780c32313f30aabc1865f14123f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets506_png_jpg.rf.7ca2cd75acb14e4626e3e910a02499bc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets515_png_jpg.rf.4f95eb4acd17d2d091c41e66e514ed5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets515_png_jpg.rf.4f95eb4acd17d2d091c41e66e514ed5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets515_png_jpg.rf.4f95eb4acd17d2d091c41e66e514ed5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets515_png_jpg.rf.4f95eb4acd17d2d091c41e66e514ed5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets518_png_jpg.rf.a95ed4eef8c662ffe756736c1f90e7ae.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets518_png_jpg.rf.a95ed4eef8c662ffe756736c1f90e7ae.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets518_png_jpg.rf.a95ed4eef8c662ffe756736c1f90e7ae.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets543_png_jpg.rf.f8dd271d68e15a5980a90df22a5959c1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets551_png_jpg.rf.4e7199fa17e96be3e611456bef728ccc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets582_png_jpg.rf.51b0c55e7ef6c6b5fe499c0eb8e91861.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets582_png_jpg.rf.51b0c55e7ef6c6b5fe499c0eb8e91861.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets582_png_jpg.rf.51b0c55e7ef6c6b5fe499c0eb8e91861.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets589_png_jpg.rf.f0249d1b21155fb226ea440ceb8001a6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets589_png_jpg.rf.f0249d1b21155fb226ea440ceb8001a6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets623_png_jpg.rf.44aaca83aacd216a6e7b95b1010a3937.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets624_png_jpg.rf.991e3b3eae0d2b1b3a7cf2e472c8362f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets624_png_jpg.rf.da5d6f0785d85b873a7c48f766004bbe.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets636_png_jpg.rf.de6371ed019a7bf018225f4d76dd1b49.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets636_png_jpg.rf.de6371ed019a7bf018225f4d76dd1b49.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets636_png_jpg.rf.de6371ed019a7bf018225f4d76dd1b49.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets680_png_jpg.rf.6a607095de27383b2d4ac9584cb5f389.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets69_png_jpg.rf.6b2d38a428be7228b9fff1bc62c55187.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets720_png_jpg.rf.1f430a1e91b00ae00e44ab89ad9321c3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets74_png_jpg.rf.c9ee683c2859ba9ad93cc719237e1251.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets74_png_jpg.rf.c9ee683c2859ba9ad93cc719237e1251.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets74_png_jpg.rf.c9ee683c2859ba9ad93cc719237e1251.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets755_png_jpg.rf.7f0b27bf201efe6ad0ec21fa026d4d8e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets755_png_jpg.rf.7f0b27bf201efe6ad0ec21fa026d4d8e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets87_png_jpg.rf.3d30a0c43888ec699f426c7a587c9c5d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/BikesHelmets94_png_jpg.rf.d5bf54991a32cd245b7ae4275dc9b735.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-01-45_640x640_jpg.rf.6d631b2f626b63f7d5a6d65f7744849f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-02-45_640x640_jpg.rf.618e50eef994983a6e69f4d6cccfd41e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-02-45_640x640_jpg.rf.618e50eef994983a6e69f4d6cccfd41e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-03-10_640x640_jpg.rf.42fd397597e0669e9d2e8853c9d9baf2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-03-10_640x640_jpg.rf.42fd397597e0669e9d2e8853c9d9baf2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-03-20_640x640_jpg.rf.3c7757bad1ceb868271f135cef86e0f9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/crop_camgtlhp555_extract_13-09-2023_22-03-24_640x640_jpg.rf.81916687fd2fafe0e27533dbf21f4b07.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_03E15054_05-10-2023_17-21-37_640_jpg.rf.09163da057c9f9290cbef3984daeb21a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_08467A7A_03-10-2023_16-01-51_640_jpg.rf.beb160fe3e79e137298bd1ced1ac8270.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_43C10211_05-10-2023_17-21-47_640_jpg.rf.838954541207b9ab1811f97f46fe1700.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_43C10211_05-10-2023_17-21-47_640_jpg.rf.838954541207b9ab1811f97f46fe1700.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_43E015044_05-10-2023_17-22-09_640_jpg.rf.54b12e07e3d89c9ffa1e2b5d6d89bdd4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_49V13637_11-09-2023_18-26-47_640_jpg.rf.073754ab0025305e49a26187abf932ff.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+valid/general_camgtlhp555_49V13637_11-09-2023_18-26-47_640_jpg.rf.073754ab0025305e49a26187abf932ff.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_51A55941_03-10-2023_16-00-43_640_jpg.rf.184300e5e959399febb970ee63641b54.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_51A55941_03-10-2023_16-00-43_640_jpg.rf.184300e5e959399febb970ee63641b54.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_51F35895_11-09-2023_09-10-09_640_jpg.rf.714eba04644b34b5b46d8ee76903817e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_59H27105_01-10-2023_16-46-39_640_jpg.rf.7c3689311b4b5b6e87848223599c8ae0.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+valid/general_camgtlhp555_59S342486_11-09-2023_08-54-08_640_jpg.rf.df6ad9929225e84dab628ea7be1aaa54.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_5_11-09-2023_08-57-24_640_jpg.rf.c94391a9dc814138cc8042c8a7d68728.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_66B28884_11-09-2023_14-10-07_640_jpg.rf.f1ccb1bdf41df47415cfa2437744759e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_66C2303_11-09-2023_18-54-10_640_jpg.rf.b798903f648359ab4e47cacbab0c79f0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_6A14889_11-09-2023_13-58-57_640_jpg.rf.f9fb206a600ec16bed6d3d41f3f7f693.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_6C1054_11-09-2023_13-41-13_640_jpg.rf.239c3f16632544864e26e78aa8caf0f9.jpg,extreme_aspect_ratio,Bike ratio 8.1,review
+valid/general_camgtlhp555_6C154342_03-10-2023_16-01-14_640_jpg.rf.79c3e269e102b6d77f0bf24444717e13.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86A09899_11-09-2023_09-49-21_640_jpg.rf.a448d2295b292d061d4f2ae58a59ba2f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86A10900_11-09-2023_15-41-19_640_jpg.rf.57108040cd91a6e42ec230bacbc179df.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86A13689_11-09-2023_14-22-59_640_jpg.rf.a16fd2ae1ce8004a6e4cf9a7dc83a50b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86A15341_11-09-2023_09-33-30_640_jpg.rf.eea391a75bd53f59a76c4c4d330bf70b.jpg,extreme_aspect_ratio,Bike ratio 10.1,review
+valid/general_camgtlhp555_86A18800_11-09-2023_13-16-59_640_jpg.rf.3b672f9b4372c9491209936fbf6e4011.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86A25538_11-09-2023_13-20-32_640_jpg.rf.7bbaf076109560b3d18945bca9a0fb6d.jpg,extreme_aspect_ratio,Bike ratio 8.5,review
+valid/general_camgtlhp555_86B00615_11-09-2023_09-51-46_640_jpg.rf.5518a7c6fa87575f52c7470b9e01c4aa.jpg,extreme_aspect_ratio,Bike ratio 9.2,review
+valid/general_camgtlhp555_86B00615_11-09-2023_09-51-46_640_jpg.rf.5518a7c6fa87575f52c7470b9e01c4aa.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/general_camgtlhp555_86B152654_11-09-2023_08-55-03_640_jpg.rf.a7977fe4258e700a9ddb85c561bb4e54.jpg,extreme_aspect_ratio,Bike ratio 11.3,review
+valid/general_camgtlhp555_86C109595_11-09-2023_17-50-51_640_jpg.rf.75ed50bee307350b8fae93a5de843ebd.jpg,extreme_aspect_ratio,Bike ratio 10.7,review
+valid/general_camgtlhp555_86C117994_11-09-2023_13-32-22_640_jpg.rf.66273ea8e0dcf07acd30adb37a235dbe.jpg,extreme_aspect_ratio,Bike ratio 17.9,review
+valid/general_camgtlhp555_86C134344_03-10-2023_16-01-57_640_jpg.rf.6ed3a9f279af62bb8e6196dcda7801b2.jpg,extreme_aspect_ratio,Bike ratio 8.7,review
+valid/general_camgtlhp555_86C170423_12-09-2023_07-46-10_640_jpg.rf.08a4b8495d65c1b38e3b3b4d21fbbc9c.jpg,extreme_aspect_ratio,Bike ratio 12.5,review
+valid/general_camgtlhp555_86C18205_11-09-2023_08-55-44_640_jpg.rf.77086cc49ba063377d4b8db4ed78e24a.jpg,extreme_aspect_ratio,Bike ratio 10.2,review
+valid/general_camgtlhp555_86C205400_11-09-2023_13-32-23_640_jpg.rf.746d9c3b6ef07abb4a4df4334d5c7ea5.jpg,extreme_aspect_ratio,Bike ratio 18.3,review
+valid/general_camgtlhp555_86F7729_12-09-2023_07-29-25_640_jpg.rf.916db2d93fe3d93cadb9bc191d8bab31.jpg,extreme_aspect_ratio,Bike ratio 8.8,review
+valid/general_camgtlhp555_86K15940_11-09-2023_14-52-38_640_jpg.rf.f54f9bf9c1a038623ca9cd4f2fa06e48.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+valid/general_camgtlhp555_AC15976_12-09-2023_08-22-46_640_jpg.rf.ffe00b7f7bc0b0ec9a48ddf9d78a0971.jpg,extreme_aspect_ratio,Bike ratio 13.2,review
+valid/general_camgtlhp555_damdong_11-09-2023_08-53-08_640_jpg.rf.84a66fa42170bc162c945c61d3bca90e.jpg,extreme_aspect_ratio,Bike ratio 14.0,review
+valid/general_camgtlhp555_damdong_11-09-2023_08-53-14_640_jpg.rf.07642334a52788939b055176548f4a89.jpg,extreme_aspect_ratio,Bike ratio 12.5,review
+valid/general_camgtlhp555_damdong_11-09-2023_08-55-42_640_jpg.rf.e2429bf0be5654771d2348a3042d8423.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+valid/general_camgtlhp555_damdong_11-09-2023_09-05-10_640_jpg.rf.181a29ba11ccd1f6781dad4f1bdec5e2.jpg,extreme_aspect_ratio,Bike ratio 9.1,review
+valid/general_camgtlhp555_damdong_11-09-2023_09-17-27_640_jpg.rf.9b04553fede192c96db9bfd282d59e24.jpg,extreme_aspect_ratio,Bus ratio 8.6,review
+valid/general_camgtlhp555_damdong_11-09-2023_09-17-58_640_jpg.rf.fe15680bfe107f5a42cc1949cdd71dd1.jpg,extreme_aspect_ratio,Bike ratio 8.3,review
+valid/general_camgtlhp555_damdong_11-09-2023_09-20-34_640_jpg.rf.d55a05fef9dac02a46d931ebcf8516da.jpg,extreme_aspect_ratio,Truck ratio 8.4,review
+valid/general_camgtlhp555_damdong_11-09-2023_09-31-40_640_jpg.rf.ae9a9cee89a8e0ab2a2de296ba2776f3.jpg,extreme_aspect_ratio,Bike ratio 19.0,review
+valid/general_camgtlhp555_damdong_11-09-2023_10-17-14_640_jpg.rf.cdd228bd9c3e979c0855c81dcf47db40.jpg,extreme_aspect_ratio,Bike ratio 8.8,review
+valid/general_camgtlhp555_damdong_11-09-2023_12-29-53_640_jpg.rf.9c9475efe4e22a49f9185b5d221f303e.jpg,extreme_aspect_ratio,Bike ratio 10.4,review
+valid/general_camgtlhp555_damdong_11-09-2023_17-56-47_640_jpg.rf.9e9dcda4d4511d6445cd3d4196cc55c4.jpg,extreme_aspect_ratio,Bike ratio 13.3,review
+valid/general_camgtlhp555_plate_new_enhanced_img_6C1265_16-09-2023_09-16-11_640_jpg.rf.bf33c881e1843a65517c16fde311edb1.jpg,extreme_aspect_ratio,Bike ratio 11.5,review
+valid/general_hubbacninh_43A31170_05-10-2023_18-23-36_640_jpg.rf.74cf85104a1f247353ab5d60564f631d.jpg,extreme_aspect_ratio,Bike ratio 10.8,review
+valid/general_hubbacninh_43B05486_05-10-2023_18-27-59_640_jpg.rf.f5b73f135c11de18058b33e6ebc032bb.jpg,extreme_aspect_ratio,Bike ratio 11.9,review
+valid/general_namha556_60C54958_05-10-2023_16-19-51_640_jpg.rf.2c04f63652745351c294e5327ef8f7c2.jpg,extreme_aspect_ratio,Bike ratio 12.6,review
+valid/general_namha557_60C41335_06-10-2023_07-57-52_640_jpg.rf.6650657b453be9f5781c00c1a54a2782.jpg,extreme_aspect_ratio,Bike ratio 10.9,review
+valid/general_namha557_60C43268_06-10-2023_09-08-30_640_jpg.rf.b71465f6d4752fd09b5896d5a69f47e1.jpg,extreme_aspect_ratio,Truck ratio 8.8,review
+valid/general_namha557_66CA00748_06-10-2023_07-46-56_640_jpg.rf.1c44eaca3486c11586ce0ede6e0e7ea7.jpg,extreme_aspect_ratio,Bike ratio 11.8,review
+valid/general_namha557_86B83086_06-10-2023_07-47-24_640_jpg.rf.1b29b373c6ce6d10746c40484ed9913c.jpg,extreme_aspect_ratio,Bike ratio 13.8,review
+valid/general_namha557_86B851815_06-10-2023_07-48-22_640_jpg.rf.afa3a9950df640dea889d4791fab1ce6.jpg,extreme_aspect_ratio,Bike ratio 9.2,review
+valid/general_namha557_86C12839_11-09-2023_10-35-47_640_jpg.rf.3ef5ba8765ecd5a9f6f5ba53d9ad9260.jpg,extreme_aspect_ratio,Truck ratio 9.5,review
+valid/general_namha557_86C18117_06-10-2023_07-45-58_640_jpg.rf.3a437eed6fd5a22212ecdec205b9a236.jpg,extreme_aspect_ratio,Bike ratio 14.3,review
+valid/train110_jpg.rf.eaa67543da29ec8a0c107827cbb234ee.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train110_jpg.rf.ec5cf74848ad1d25dfe320ca7aa43613.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train115_jpg.rf.ec6f2daedac2c08d92c3f708480c3962.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train333_jpg.rf.f1d836232a55c21b60091b1c4514e9dd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train382_jpg.rf.c1128a13e3f4148e28510c6985a530d3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train42_jpg.rf.1a05c30511c901bd6b7b8c99250e9bb1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train42_jpg.rf.1a05c30511c901bd6b7b8c99250e9bb1.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train453_jpg.rf.de327767a5ecefe539f0aa50c570829e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train453_jpg.rf.de327767a5ecefe539f0aa50c570829e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train453_jpg.rf.de327767a5ecefe539f0aa50c570829e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train472_jpg.rf.adf28efeff5620b4173565cf083f2269.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train474_jpg.rf.0ed22dd30c39abbb463e2fde389fc95f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train483_jpg.rf.681ffcc5e4f2381961d0e47ba3ec5a2f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train484_jpg.rf.7c7ce408e007fa0bc378b4da65782e0e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train484_jpg.rf.7c7ce408e007fa0bc378b4da65782e0e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train508_jpg.rf.490133afaa14f061ac193fb63441b8ed.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train508_jpg.rf.6d9bf4a70fce03709a23929d2916134b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train606_jpg.rf.09b77701de6af288b243964a6ee10eb9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train676_jpg.rf.640c5f69f40bdc4b94560262a583e2af.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train691_jpg.rf.033010673d252a34cdedc9a61ed24e5b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/train71_jpg.rf.76c341fc7b7b4cf110459ac3bba6cf20.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+valid/val11_jpg.rf.34d5793003ec6f7d17f39d03be9eec48.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/0-280649-3-102-1-101605626423_jpg.rf.735bd6a4af237b6090f44e2679c4647d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/0-280649-3-198-1-94806021882_jpg.rf.4d5d19824cebf465997bf28554066c51.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/0-280649-3-37-1-98657529065_jpg.rf.d8217a91b5a57e36a703983e065d24d3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/0-280774-3-205-1-99148830168_jpg.rf.e87c0fa9e567cbd88ecb33d87e8ee08f.jpg,helmet_box_too_large,Helmet covers 16% image,review
+test/0-280774-3-205-1-99148830168_jpg.rf.e87c0fa9e567cbd88ecb33d87e8ee08f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/102_8263a6df_4cd7_44ef_88b0_366f7038bdbd_jpeg_jpg.rf.10efdcc4ac579c718249480943b2dc77.jpg,helmet_box_too_large,Helmet covers 31% image,review
+test/102_8263a6df_4cd7_44ef_88b0_366f7038bdbd_jpeg_jpg.rf.10efdcc4ac579c718249480943b2dc77.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/105_1cae94c5_d81a_4c7c_a2c2_10d0d4aed297_jpeg_jpg.rf.6477dda879c4b8e8699718f660419cb3.jpg,helmet_box_too_large,Helmet covers 28% image,review
+test/105_1cae94c5_d81a_4c7c_a2c2_10d0d4aed297_jpeg_jpg.rf.6477dda879c4b8e8699718f660419cb3.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/105_1cae94c5_d81a_4c7c_a2c2_10d0d4aed297_jpeg_jpg.rf.ac3d892ad97712b2778d1f7f9197c96b.jpg,helmet_box_too_large,Helmet covers 28% image,review
+test/105_1cae94c5_d81a_4c7c_a2c2_10d0d4aed297_jpeg_jpg.rf.ac3d892ad97712b2778d1f7f9197c96b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/106_e55259f6_c13e_4b7d_a2a3_de0c70f00f5f_jpeg_jpg.rf.3dc563f71a35c7db54521ec7e60cdce4.jpg,helmet_box_too_large,Helmet covers 32% image,review
+test/106_e55259f6_c13e_4b7d_a2a3_de0c70f00f5f_jpeg_jpg.rf.3dc563f71a35c7db54521ec7e60cdce4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/108_274dce82_06eb_4fb1_a08f_e9619f82853a_jpeg_jpg.rf.c87de06046a66607ead965faa5ac1471.jpg,helmet_box_too_large,Helmet covers 36% image,review
+test/108_274dce82_06eb_4fb1_a08f_e9619f82853a_jpeg_jpg.rf.c87de06046a66607ead965faa5ac1471.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/117_6997be81_abe1_469b_9a9f_b12969777aba_jpeg_jpg.rf.8362ea9f42b1ce0cbd730eb2789c4e6a.jpg,helmet_box_too_large,Helmet covers 76% image,review
+test/117_6997be81_abe1_469b_9a9f_b12969777aba_jpeg_jpg.rf.8362ea9f42b1ce0cbd730eb2789c4e6a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/130_a1cb3ab1_df64_4f1d_bb26_0ea6e8995c4c_jpeg_jpg.rf.9c6c4e96c6c819f75268327b275d0d54.jpg,helmet_box_too_large,Helmet covers 34% image,review
+test/130_a1cb3ab1_df64_4f1d_bb26_0ea6e8995c4c_jpeg_jpg.rf.9c6c4e96c6c819f75268327b275d0d54.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/165_82fb64ae_b3ca_4fb2_a5da_d78fdb40df3b_jpeg_jpg.rf.58f68b8f26e4cf51ce1998067e5d126c.jpg,helmet_box_too_large,Helmet covers 37% image,review
+test/165_82fb64ae_b3ca_4fb2_a5da_d78fdb40df3b_jpeg_jpg.rf.58f68b8f26e4cf51ce1998067e5d126c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/205_108b076d_47f0_46a1_97d4_476eac28b1c1_jpeg_jpg.rf.2ad371976166c8d7379ff53386adad75.jpg,helmet_box_too_large,Helmet covers 37% image,review
+test/205_108b076d_47f0_46a1_97d4_476eac28b1c1_jpeg_jpg.rf.2ad371976166c8d7379ff53386adad75.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/230_065404fc_f92b_459f_bff0_9dde4f414677_jpeg_jpg.rf.a077a8dec59f30ff72a799b9e214d6fe.jpg,helmet_box_too_large,Helmet covers 24% image,review
+test/230_065404fc_f92b_459f_bff0_9dde4f414677_jpeg_jpg.rf.a077a8dec59f30ff72a799b9e214d6fe.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/262_05fda1ca_dfa7_485e_8b5f_d6a6112eb2cd_jpeg_jpg.rf.3e359d6533cc5da7dc89531672a2311b.jpg,helmet_box_too_large,Helmet covers 33% image,review
+test/262_05fda1ca_dfa7_485e_8b5f_d6a6112eb2cd_jpeg_jpg.rf.3e359d6533cc5da7dc89531672a2311b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/26_jpg.rf.6e6dad6db5a78acc5be1dde1d7f98843.jpg,helmet_box_too_large,Helmet covers 92% image,review
+test/26_jpg.rf.6e6dad6db5a78acc5be1dde1d7f98843.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets136_png_jpg.rf.787eea1798f87fd41c9ba73ca705c21e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets138_png_jpg.rf.5665f23712ffff0ab6e25e903e08f549.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets138_png_jpg.rf.b342a650289a2b0116e07163ba6df3d0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets142_png_jpg.rf.30c76e7aebfe7a09ebae7c36c2585f5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets148_png_jpg.rf.69fa50bda6fb980b3fa21191b545e7f6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets148_png_jpg.rf.69fa50bda6fb980b3fa21191b545e7f6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets159_png_jpg.rf.128ac0f9f1a440e9ece387b381a6219e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets159_png_jpg.rf.128ac0f9f1a440e9ece387b381a6219e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets15_png_jpg.rf.59653819f32c3432f0628540db187528.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets15_png_jpg.rf.6a8bd0edc0ed184a45156b30f28ef100.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets15_png_jpg.rf.6a8bd0edc0ed184a45156b30f28ef100.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets162_png_jpg.rf.a0ee1e551b688094557ba465e72821a8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets173_png_jpg.rf.0975eeaf553215f64b46d0acfe425d1b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets177_png_jpg.rf.45ce370a07d5b9062a19563c019a7847.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets185_png_jpg.rf.cd733cd21ed35fb85ba98c5dd92faafb.jpg,helmet_box_too_large,Helmet covers 17% image,review
+test/BikesHelmets185_png_jpg.rf.cd733cd21ed35fb85ba98c5dd92faafb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets185_png_jpg.rf.cd733cd21ed35fb85ba98c5dd92faafb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets191_png_jpg.rf.7e985827e1dda7132c76259d9b340d40.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets206_png_jpg.rf.14a561f4edcbbe7f0be06fc59e3d8f45.jpg,helmet_box_too_large,Helmet covers 18% image,review
+test/BikesHelmets206_png_jpg.rf.14a561f4edcbbe7f0be06fc59e3d8f45.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets213_png_jpg.rf.16b2445048a5a7f34fa231b1e58d7c52.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets213_png_jpg.rf.16b2445048a5a7f34fa231b1e58d7c52.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets234_png_jpg.rf.3b90ea146042cab720aee83e8bff42ed.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets253_png_jpg.rf.7ea54277899d173cd6406f268de51851.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets25_png_jpg.rf.8993299756f64aa4cfa0583c9c719d45.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets25_png_jpg.rf.8993299756f64aa4cfa0583c9c719d45.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets281_png_jpg.rf.4298d35b6fd88f45403ce78c3b8c41ee.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets286_png_jpg.rf.c35b34aecf3849ffe3db5c57a4df9525.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets286_png_jpg.rf.c35b34aecf3849ffe3db5c57a4df9525.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets286_png_jpg.rf.c35b34aecf3849ffe3db5c57a4df9525.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets297_png_jpg.rf.2cb61eec7f3c4b7d4800c51a11f5cd36.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets309_png_jpg.rf.c197def77a89efee0a888408d30edbdc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets329_png_jpg.rf.9556b81440906cf656d46c60d670f886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets329_png_jpg.rf.9556b81440906cf656d46c60d670f886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets329_png_jpg.rf.9556b81440906cf656d46c60d670f886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets329_png_jpg.rf.9556b81440906cf656d46c60d670f886.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets330_png_jpg.rf.95abd9f9613f469f760fbcf17a5221fd.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets351_png_jpg.rf.383a51b62bec5e4a99a1fd8a67a8cc30.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets351_png_jpg.rf.383a51b62bec5e4a99a1fd8a67a8cc30.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets351_png_jpg.rf.383a51b62bec5e4a99a1fd8a67a8cc30.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets355_png_jpg.rf.8d149f906b820e150cc2abb24caa0fe6.jpg,helmet_box_too_large,Helmet covers 23% image,review
+test/BikesHelmets355_png_jpg.rf.8d149f906b820e150cc2abb24caa0fe6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets374_png_jpg.rf.6e1dca6a24fdaf09916a6dc036844898.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.bfb10ed00eb819e04d45c52c41372e4a.jpg,duplicate_box,Helmet IoU=1.00,error
+test/BikesHelmets446_png_jpg.rf.bfb10ed00eb819e04d45c52c41372e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.bfb10ed00eb819e04d45c52c41372e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.bfb10ed00eb819e04d45c52c41372e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.bfb10ed00eb819e04d45c52c41372e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.d873036fd5cb3e7d43764beba3879e4a.jpg,duplicate_box,Helmet IoU=1.00,error
+test/BikesHelmets446_png_jpg.rf.d873036fd5cb3e7d43764beba3879e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.d873036fd5cb3e7d43764beba3879e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.d873036fd5cb3e7d43764beba3879e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets446_png_jpg.rf.d873036fd5cb3e7d43764beba3879e4a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets464_png_jpg.rf.03fd201b64c47067fe8358b104e56a17.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets487_png_jpg.rf.b37833c4a25632284335bfaf1f285584.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets487_png_jpg.rf.b37833c4a25632284335bfaf1f285584.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets487_png_jpg.rf.b37833c4a25632284335bfaf1f285584.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets499_png_jpg.rf.4130957461b68663d92c583e1c9f626e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets502_png_jpg.rf.43259383b4fe8883d41ad254eb27bb14.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets502_png_jpg.rf.43259383b4fe8883d41ad254eb27bb14.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets507_png_jpg.rf.948edf31f3ca1b07ebe0bcad810c91c9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets529_png_jpg.rf.b9f24613beae15f47b3e6f64b6e49077.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets529_png_jpg.rf.b9f24613beae15f47b3e6f64b6e49077.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets543_png_jpg.rf.521eecb826af4aafd95adbb80ad664aa.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets56_png_jpg.rf.4453bc4c913029a26169abd10ee6e4e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets56_png_jpg.rf.4453bc4c913029a26169abd10ee6e4e6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets573_png_jpg.rf.392a010620a455d6636d1b21c45669bb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets573_png_jpg.rf.392a010620a455d6636d1b21c45669bb.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets616_png_jpg.rf.37c9396fd5f5c01250886c365da08e01.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets616_png_jpg.rf.37c9396fd5f5c01250886c365da08e01.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets616_png_jpg.rf.37c9396fd5f5c01250886c365da08e01.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets616_png_jpg.rf.37c9396fd5f5c01250886c365da08e01.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets620_png_jpg.rf.6a62a7a6c13e8ab63024582c64b185ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets620_png_jpg.rf.6a62a7a6c13e8ab63024582c64b185ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets620_png_jpg.rf.6a62a7a6c13e8ab63024582c64b185ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets620_png_jpg.rf.6a62a7a6c13e8ab63024582c64b185ec.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets636_png_jpg.rf.b26ed17837261d765d7c8734c0aeb322.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets636_png_jpg.rf.b26ed17837261d765d7c8734c0aeb322.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets636_png_jpg.rf.b26ed17837261d765d7c8734c0aeb322.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets649_png_jpg.rf.3d147ee2812c63eb12a52862288233b2.jpg,helmet_box_too_large,Helmet covers 29% image,review
+test/BikesHelmets649_png_jpg.rf.3d147ee2812c63eb12a52862288233b2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets651_png_jpg.rf.94ab5d8aac9b950648be50ea2ee3a8fc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets651_png_jpg.rf.94ab5d8aac9b950648be50ea2ee3a8fc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets67_png_jpg.rf.26346dd463f3ce1ca79b0ce4554b8029.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets67_png_jpg.rf.26346dd463f3ce1ca79b0ce4554b8029.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets70_png_jpg.rf.cde1902cbd507a0cff882c58a3b32518.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets747_png_jpg.rf.e42b20238dbc504b787c30e90f2e63bc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets747_png_jpg.rf.e42b20238dbc504b787c30e90f2e63bc.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/BikesHelmets85_png_jpg.rf.28a1709b57813129102be133116bcbb5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/crop_camgtlhp555_extract_13-09-2023_21-59-54_640x640_jpg.rf.7d49877e87bae88f0f98cd99a2504b08.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/crop_camgtlhp555_extract_13-09-2023_22-01-52_640x640_jpg.rf.201ef31a9cbbad778f4e15a82cdbbe9b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_3E015044_05-10-2023_17-21-56_640_jpg.rf.dbaff17ca919ed030d0417b6d54d10ba.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_3E015044_05-10-2023_17-21-56_640_jpg.rf.dbaff17ca919ed030d0417b6d54d10ba.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_43G10211_05-10-2023_17-21-45_640_jpg.rf.d2f4f2f73df43ad2ed6f6cf50bb4097d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_43G10211_05-10-2023_17-21-45_640_jpg.rf.d2f4f2f73df43ad2ed6f6cf50bb4097d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_43G10211_05-10-2023_17-21-45_640_jpg.rf.d2f4f2f73df43ad2ed6f6cf50bb4097d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_642_11-09-2023_13-38-16_640_jpg.rf.fe96f2b8eee7c3cfedd2a4d802719823.jpg,extreme_aspect_ratio,Car ratio 10.3,review
+test/general_camgtlhp555_66B910784_11-09-2023_19-44-35_640_jpg.rf.5414288ca0d7de89bd4a8be9db393b25.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86165033_11-09-2023_13-46-04_640_jpg.rf.1f7b6f043b74e83014e371a21a72d484.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86165033_11-09-2023_13-46-04_640_jpg.rf.1f7b6f043b74e83014e371a21a72d484.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86A04025_11-09-2023_15-02-55_640_jpg.rf.652ecb6e5c2af184a96d3d0ca9ad7cad.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86A04025_11-09-2023_15-02-55_640_jpg.rf.652ecb6e5c2af184a96d3d0ca9ad7cad.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86A04025_11-09-2023_15-02-55_640_jpg.rf.652ecb6e5c2af184a96d3d0ca9ad7cad.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86B459295_11-09-2023_13-55-35_640_jpg.rf.ac2981edf15bdf8b3ea86a4854a7424b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C11607_12-09-2023_07-35-07_640_jpg.rf.7babc2619ced3d299c0ad1701f219d5e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C116123_11-09-2023_13-35-19_640_jpg.rf.54bb2b0ed8be92dd3cc40e6c73da3acf.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C116123_11-09-2023_13-35-19_640_jpg.rf.54bb2b0ed8be92dd3cc40e6c73da3acf.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C118286_12-09-2023_08-49-21_640_jpg.rf.ef57ec6158e0cfec664fc8deb346f09d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C124868_03-10-2023_16-02-32_640_jpg.rf.8bf4d60473df4cb8cb45dad3d1c3cada.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C147028_11-09-2023_13-47-40_640_jpg.rf.1e6a17355680674fddab2b5dd9fd4975.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C152855_11-09-2023_09-58-11_640_jpg.rf.a9a8d70a9f44b26b8f7747165a9e703f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C155893_11-09-2023_15-05-35_640_jpg.rf.34eb1fb5904ac1e186fc1084aff47f2e.jpg,extreme_aspect_ratio,Car ratio 10.4,review
+test/general_camgtlhp555_86C16464_03-10-2023_16-02-34_640_jpg.rf.d9b49e4a5f3ce291cd66f6290eec327c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C19559_11-09-2023_09-37-37_640_jpg.rf.e190699c0693b78d15a5ba02556d41a9.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C20555_12-09-2023_08-42-29_640_jpg.rf.39758e33ad87a0965e4cef18a91db504.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C20719_03-10-2023_16-01-42_640_jpg.rf.3d331a7ecc1d49710b489b8b406ed676.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86C215687_12-09-2023_07-30-43_640_jpg.rf.f79400043d4cfc5144b7e167049458b0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86F552_12-09-2023_09-11-45_640_jpg.rf.fb19c942e31cc96c6871d6450988be9f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86K94392_12-09-2023_05-54-50_640_jpg.rf.52be9324dc0f4b9b38327ae1634c05f8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86K94392_12-09-2023_05-54-50_640_jpg.rf.52be9324dc0f4b9b38327ae1634c05f8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_86L34646_11-09-2023_13-41-16_640_jpg.rf.34cca57ad7b4e4c4e61eb889e111d624.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_08-40-26_640_jpg.rf.15766a36d2feaa4bccf16a83ec6f88ed.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+test/general_camgtlhp555_damdong_11-09-2023_08-47-05_640_jpg.rf.376ab6de6ba5f930c25c255d26dc494e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_08-58-02_640_jpg.rf.89fd0f490b84297c05046b813ad24937.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_08-59-44_640_jpg.rf.d249e7fb17df59370bab7427f88980f7.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-14-26_640_jpg.rf.6e6cefeb9763b2dbc5f22eeed9e6b262.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-14-26_640_jpg.rf.6e6cefeb9763b2dbc5f22eeed9e6b262.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-14-49_640_jpg.rf.337b8d8e8fecbb3adbac2b187b99b383.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-22-56_640_jpg.rf.28d257a4e24be47596f84ef9204f33ee.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-32-22_640_jpg.rf.1b1e6a37a1993c3b0badfc729d99a340.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-32-22_640_jpg.rf.1b1e6a37a1993c3b0badfc729d99a340.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-49-41_640_jpg.rf.e9da0c6b3eba2ead2ce408bca9b09979.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_09-56-26_640_jpg.rf.aeb20af1b4cf382522e9632caf09c887.jpg,box_too_small,Helmet 2.5x1.0px,review
+test/general_camgtlhp555_damdong_11-09-2023_10-15-43_640_jpg.rf.0d4d61d453ce90ecdb54e197d9cc168d.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_10-44-17_640_jpg.rf.cc23ff1bd8cb84ce958b8d0a4f1d2bc2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_10-50-09_640_jpg.rf.734d3bb30b3d45cf8fd7a9221852faba.jpg,extreme_aspect_ratio,Bike ratio 8.2,review
+test/general_camgtlhp555_damdong_11-09-2023_10-50-50_640_jpg.rf.970e4f8fa7a55d59c1d0073c5d9f61fd.jpg,extreme_aspect_ratio,Bike ratio 9.0,review
+test/general_camgtlhp555_damdong_11-09-2023_11-57-56_640_jpg.rf.da17ffc3e670557c734b8cac97332fd8.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_damdong_11-09-2023_12-22-55_640_jpg.rf.7f858022ff7ef0d6e7a8df4ddaf9e1f5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/general_camgtlhp555_plate_new_enhanced_img_86C167223_16-09-2023_09-09-26_640_jpg.rf.560fc8c6833cf77ddce11c25d1c694b9.jpg,extreme_aspect_ratio,Bike ratio 10.3,review
+test/general_camgtlhp555_plate_new_enhanced_img_86C205449_16-09-2023_09-14-45_640_jpg.rf.550c56766a1365068c3c425f294cef19.jpg,extreme_aspect_ratio,Bike ratio 10.2,review
+test/general_namha556_06065_28-09-2023_10-45-23_640_jpg.rf.f244bd5f956f85854994fa342e76bd33.jpg,extreme_aspect_ratio,Truck ratio 8.3,review
+test/general_namha557_151F38600_06-10-2023_07-48-14_640_jpg.rf.2791e51e89a44ae2d13ba8372a69d3d7.jpg,extreme_aspect_ratio,Bike ratio 8.6,review
+test/general_namha557_60H04027_06-10-2023_07-46-24_640_jpg.rf.cf4ac8bcf3e0ba840dfb377dcb9b9433.jpg,extreme_aspect_ratio,Bike ratio 10.0,review
+test/general_namha557_86B805825_06-10-2023_09-48-11_640_jpg.rf.aefc03205354b7faca537f770538264e.jpg,extreme_aspect_ratio,Bike ratio 8.7,review
+test/general_namha557_86B820724_06-10-2023_07-48-12_640_jpg.rf.feb0b6c18f0c8ee0cfd892f3da05d416.jpg,extreme_aspect_ratio,Bike ratio 9.3,review
+test/Image_10xe_ba_gac_640_jpg.rf.1fc4b72fedb2ae4d56902e411bb529b8.jpg,box_too_large,Truck covers 92% image,review
+test/Image_93xe_tai_van_640_jpg.rf.fbdaa59386b3e5a5267a3552a0dcb454.jpg,box_too_large,Bus covers 91% image,review
+test/test1_jpg.rf.ad1b6590579d5950567a9a1b14f242e4.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/test47_jpg.rf.04b5f6cc3e3ae5d037b2610a0bca5728.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train118_jpg.rf.22e70f9e13d8c7df7625061361f5aba5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train118_jpg.rf.22e70f9e13d8c7df7625061361f5aba5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train118_jpg.rf.22e70f9e13d8c7df7625061361f5aba5.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train301_jpg.rf.5c36b4174d38e192d5a0914f5a8f5725.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train301_jpg.rf.5c36b4174d38e192d5a0914f5a8f5725.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train301_jpg.rf.5c36b4174d38e192d5a0914f5a8f5725.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train343_jpg.rf.a1a8b894d711ec2a06ec3d453993ce3b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train343_jpg.rf.a1a8b894d711ec2a06ec3d453993ce3b.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train345_jpg.rf.517319eef4d32e7c572bc0ad77026ca6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train355_jpg.rf.eac4ac019d8c824f01c018ddfef2e1b6.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train356_jpg.rf.575d20d0bda1bf885115e0d16895ce6a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train356_jpg.rf.575d20d0bda1bf885115e0d16895ce6a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train393_jpg.rf.f873b013dece63d211bdb321bea30812.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train418_jpg.rf.83e487c60e62f8ff3bbb0c939afb52b2.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train437_jpg.rf.c9d39cb4043dc920df92aae57618019a.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train452_jpg.rf.5aaab225270b4f5ff167e5e36845690c.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train463_jpg.rf.6e18bd67d86f6df92ccf00cf8db4233f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train463_jpg.rf.91c4ee433452843fa77f12e4abcba184.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train571_jpg.rf.11bf4b03111244fb51215d18cde534f0.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train603_jpg.rf.358cb327fee5696af769aad16a7ab472.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train660_jpg.rf.aacb75ad530457f783bf3376d2ce7d6e.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train693_jpg.rf.d7e20010a3bb0a419d34b2eb13d53f5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review
+test/train693_jpg.rf.d7e20010a3bb0a419d34b2eb13d53f5f.jpg,helmet_without_bike,Helmet không gần box Bike nào (ảnh crop? thiếu nhãn Bike?),review

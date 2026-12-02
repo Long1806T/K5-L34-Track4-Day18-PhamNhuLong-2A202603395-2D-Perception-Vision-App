@@ -6,3 +6,13 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+
+# Dataset (ảnh có biển số; tải lại từ Roboflow + tạo lại bằng src/phase3_build_dataset.py)
+/TRAFFIC DETECTION.v3i.yolo26/
+/Vehicle_Detection_Dataset_v1/
+/Vehicle_Detection_Dataset_v2/
+/work/
+/out/
+/yolo11*.pt
+/weights/
+/logs/helmet_only_train.log

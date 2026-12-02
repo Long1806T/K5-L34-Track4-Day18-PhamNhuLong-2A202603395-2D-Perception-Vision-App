@@ -1,0 +1,40 @@
+{
+ "weights": "models/final.pt",
+ "conf_from_val": 0.55,
+ "jam_rule": "PCU >= 6.0 trong 3 frame liên tiếp (bật) / < 6.0 trong 3 frame liên tiếp (tắt)",
+ "source": "ảnh TEST, xếp theo giờ chụp",
+ "sequences": {
+  "camgtlhp555": {
+   "frames": 30,
+   "frames_pcu_over_threshold": 0,
+   "frames_with_jam_alert": 0,
+   "alert_state_changes": 0,
+   "mean_per_frame": {
+    "Bike": 8.9,
+    "Car": 0.3,
+    "Bus": 0.0,
+    "Truck": 0.0,
+    "Helmet": 0.0
+   },
+   "max_pcu": 4.2,
+   "min_pcu": 2.1,
+   "camera_seen_in_training": true
+  },
+  "hubbacninh": {
+   "frames": 30,
+   "frames_pcu_over_threshold": 26,
+   "frames_with_jam_alert": 27,
+   "alert_state_changes": 1,
+   "mean_per_frame": {
+    "Bike": 4.0,
+    "Car": 5.8,
+    "Bus": 0.2,
+    "Truck": 0.0,
+    "Helmet": 0.0
+   },
+   "max_pcu": 10.7,
+   "min_pcu": 4.6,
+   "camera_seen_in_training": false
+  }
+ }
+}

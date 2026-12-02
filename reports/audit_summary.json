@@ -1,0 +1,76 @@
+{
+  "raw_dataset": "TRAFFIC DETECTION.v3i.yolo26",
+  "images": 9995,
+  "unique_original_names": 9779,
+  "corrupt_images": 0,
+  "background_images": 105,
+  "boxes_total": 63586,
+  "resolutions": {
+    "640x640": 9995
+  },
+  "raw_split_counts": {
+    "train": 6743,
+    "valid": 2096,
+    "test": 1156
+  },
+  "invalid_label_issues": {},
+  "annotation_issue_counts": {
+    "helmet_box_too_large": 52,
+    "helmet_without_bike": 560,
+    "extreme_aspect_ratio": 169,
+    "box_too_large": 9,
+    "duplicate_box": 2,
+    "box_too_small": 1
+  },
+  "duplicates": {
+    "md5_exact": 0,
+    "same_original_name": 216,
+    "phash_near_pairs": 1372,
+    "cross_split_any_method": 731
+  },
+  "diversity": {
+    "night_like_brightness_lt_60": 876,
+    "dark_60_90": 1526,
+    "normal_ge_90": 7593,
+    "crowded_ge_20_boxes": 368,
+    "images_with_small_objects": 1752,
+    "small_object_instances": 3035,
+    "families": {
+      "plate_cam": 31,
+      "numeric": 82,
+      "camera": 8591,
+      "BikesHelmets": 325,
+      "Image": 399,
+      "qqw": 1,
+      "test": 56,
+      "train": 463,
+      "val": 47
+    },
+    "cameras": {
+      "cam280649": 14,
+      "cam280774": 16,
+      "numeric": 82,
+      "camgtlhp554": 369,
+      "camgtlhp556": 18,
+      "BikesHelmets": 325,
+      "camgtlhp555": 3535,
+      "30-03-2023": 20,
+      "hoaphu554": 586,
+      "hoaphu555": 331,
+      "hubbacninh": 378,
+      "kdcbenloi555": 422,
+      "kdcbenloi": 1,
+      "namha556": 1121,
+      "namha557": 1804,
+      "Test": 5,
+      "Image": 399,
+      "qqw": 1,
+      "test": 56,
+      "train": 463,
+      "val": 47,
+      "cam281012": 1,
+      "khonguyenluan554": 1
+    }
+  },
+  "manual_review_images": 151
+}

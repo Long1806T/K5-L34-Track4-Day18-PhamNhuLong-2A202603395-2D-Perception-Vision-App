@@ -1,0 +1,6 @@
+class_id,class,raw_class_id,instances,images_with_class,instances_train,instances_valid,instances_test
+0,Bike,0,46504,6633,32092,9569,4843
+1,Car,2,8055,4499,5651,1575,829
+2,Bus,1,1190,1002,844,217,129
+3,Truck,4,2945,2453,2059,608,278
+4,Helmet,3,4892,1483,1294,1345,2253

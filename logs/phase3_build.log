@@ -1,0 +1,54 @@
+{
+ "dropped_duplicate_exports": 216,
+ "groups": 1293,
+ "boxes_dropped_duplicate": 1
+}
+{
+ "split_policy": "group split: camera+date+hour sessions, near-duplicates (pHash<=4) merged; cameras ['hubbacninh'] held out for test only",
+ "split_counts": {
+  "test": 1394,
+  "train": 6835,
+  "valid": 1550
+ },
+ "group_counts": {
+  "train": 893,
+  "valid": 194,
+  "test": 206
+ },
+ "instances": {
+  "train": {
+   "Helmet": 3111,
+   "Bike": 31980,
+   "Car": 4245,
+   "Truck": 2084,
+   "Bus": 665
+  },
+  "valid": {
+   "Helmet": 816,
+   "Bike": 8157,
+   "Car": 983,
+   "Bus": 133,
+   "Truck": 519
+  },
+  "test": {
+   "Helmet": 702,
+   "Bike": 6159,
+   "Car": 2819,
+   "Bus": 389,
+   "Truck": 341
+  }
+ },
+ "leak_check": {
+  "groups_in_multiple_splits": 0,
+  "original_names_in_multiple_splits": 0,
+  "near_duplicate_pairs_across_splits": 0
+ },
+ "subsets": {
+  "valid_helmet_annotated": 199,
+  "test_helmet_annotated": 218,
+  "test_seen_cameras": 1016,
+  "test_unseen_camera": 378,
+  "test_night": 184,
+  "train_helmet_annotated": 1047
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "hubbacninh": {
+  "bus_gt": 286,
+  "fate": {
+   "khong_co_box": 118,
+   "pred_Car": 117,
+   "pred_Bus": 51
+  },
+  "bus_size_px_median": 45.9
+ },
+ "seen": {
+  "bus_gt": 103,
+  "fate": {
+   "pred_Bus": 69,
+   "pred_Car": 10,
+   "khong_co_box": 21,
+   "pred_Truck": 3
+  },
+  "bus_size_px_median": 248.9
+ }
+}

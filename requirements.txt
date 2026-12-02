@@ -1,0 +1,8 @@
+# Đã kiểm tra với Python 3.12.10, Windows 11, RTX 5050 (CUDA 13)
+# PyTorch: cài bản phù hợp GPU theo https://pytorch.org (đã dùng torch 2.14.0+cu130)
+ultralytics==8.4.153
+opencv-python>=4.10
+numpy>=2.0
+pandas>=2.2
+pillow>=10.0
+gradio>=5.0
